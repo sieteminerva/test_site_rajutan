@@ -1,471 +1,351 @@
 import { ComponentRegistry, DOMRenderer, AioApp } from "@aio-ui/core";
 import { HashRouter } from "@aio-ui/router";
+import { HttpService } from "@aio-ui/http-service";
 import { AnimationsService } from "@aio-ui/animations";
 
 /** Generated from preset.json — edit the preset, not this file. */
 const PRESET = {
-  "id": "kriya-b57",
+  "id": "warna-homepage",
   "presetSchema": 1,
   "engine": {
-    "range": "^0.2.4",
-    "resolved": "0.2.4"
+    "range": "^0.1.0",
+    "resolved": "0.1.3"
   },
-  "model": "profile",
+  "model": "gallery",
   "theme": "default",
   "site": {
-    "name": "Kriya B57",
-    "locale": "id",
-    "tagline": "Ruang karya perajin lokal yang menghadirkan kehangatan buatan tangan.",
-    "seo": {
-      "title": "Kriya B57",
-      "description": "Kriya B57 adalah ruang karya perajin lokal yang menampilkan kerajinan buatan tangan, layanan pesanan khusus, dan cerita di balik setiap karya.",
-      "keywords": [
-        "kriya",
-        "perajin lokal",
-        "kerajinan tangan",
-        "kriya b57",
-        "produk handmade"
-      ]
-    }
+    "name": "Warna Trip",
+    "locale": "id"
   },
   "pages": [
     {
       "id": "home",
       "route": "/",
       "content": {
-        "main": {
-          "content": [
-            {
-              "section#hero": {
-                "content": [
-                  {
-                    "div.hero-inner": {
-                      "content": [
-                        {
-                          "h1.title": {
-                            "content": "Kriya B57",
-                            "attrs": {
-                              "animation": "fade-in"
-                            }
-                          }
-                        },
-                        {
-                          "p.lead": {
-                            "content": "Ruang karya perajin lokal. Setiap benda dibuat dengan tangan, dengan waktu, dan dengan cerita yang layak untuk sampai ke rumah Anda."
-                          }
-                        },
-                        {
-                          "div.hero-actions": {
-                            "content": [
-                              {
-                                "a.button": {
-                                  "content": "Lihat Karya",
-                                  "attrs": {
-                                    "href": "/portofolio"
-                                  }
-                                }
-                              },
-                              {
-                                "a.button.secondary": {
-                                  "content": "Hubungi Kami",
-                                  "attrs": {
-                                    "href": "/kontak"
-                                  }
-                                }
-                              }
-                            ]
-                          }
-                        }
-                      ]
-                    }
-                  }
-                ]
-              }
+        "section#hero": {
+          "content": {
+            "h1.title": {
+              "attrs": {
+                "animation": "typewriter",
+                "animation-chain": "true"
+              },
+              "content": "Kriya Nusantara"
             },
-            {
-              "section#tentang-singkat": {
-                "content": [
-                  {
-                    "h2": {
-                      "content": "Tentang Kami"
-                    }
-                  },
-                  {
-                    "p": {
-                      "content": "Kriya B57 lahir dari keinginan sederhana: memberi ruang bagi perajin lokal untuk memperlihatkan hasil kerjanya. Kami percaya bahwa benda buatan tangan membawa kehangatan yang tidak bisa ditiru mesin."
-                    }
-                  },
-                  {
-                    "p": {
-                      "content": "Dari proses memilih bahan hingga sentuhan akhir, semua dikerjakan dengan sabar oleh tangan-tangan yang sudah terbiasa."
-                    }
-                  }
-                ]
-              }
+            "div#masonry": {
+              "builder": "masonry",
+              "content": []
             },
-            {
-              "section#layanan-singkat": {
-                "content": [
-                  {
-                    "h2": {
-                      "content": "Yang Kami Kerjakan"
-                    }
-                  },
-                  {
-                    "div#layanan-grid": {
-                      "content": [
-                        {
-                          "div.card": {
-                            "content": [
-                              {
-                                "h3": {
-                                  "content": "Kerajinan Tangan"
-                                }
-                              },
-                              {
-                                "p": {
-                                  "content": "Beragam benda fungsional dan dekoratif yang dibuat satu per satu."
-                                }
-                              }
-                            ]
-                          }
-                        },
-                        {
-                          "div.card": {
-                            "content": [
-                              {
-                                "h3": {
-                                  "content": "Pesanan Khusus"
-                                }
-                              },
-                              {
-                                "p": {
-                                  "content": "Ingin bentuk atau ukuran tertentu? Kami terbuka untuk diskusi."
-                                }
-                              }
-                            ]
-                          }
-                        },
-                        {
-                          "div.card": {
-                            "content": [
-                              {
-                                "h3": {
-                                  "content": "Kolaborasi"
-                                }
-                              },
-                              {
-                                "p": {
-                                  "content": "Bekerja sama dengan komunitas dan usaha lokal untuk tumbuh bersama."
-                                }
-                              }
-                            ]
-                          }
-                        }
-                      ]
-                    }
-                  }
-                ]
-              }
-            },
-            {
-              "section#ajakan": {
-                "content": [
-                  {
-                    "h2": {
-                      "content": "Mari Berbincang"
-                    }
-                  },
-                  {
-                    "p": {
-                      "content": "Punya pertanyaan tentang karya kami atau ingin memesan sesuatu? Kirimkan pesan, kami akan membalas secepatnya."
-                    }
-                  },
-                  {
-                    "a.button": {
-                      "content": "Kirim Pesan",
-                      "attrs": {
-                        "href": "/kontak"
-                      }
-                    }
-                  }
-                ]
-              }
+            "div#carousel": {
+              "builder": "carousel",
+              "content": []
             }
-          ]
-        }
-      }
-    },
-    {
-      "id": "layanan",
-      "route": "/layanan",
-      "content": {
-        "main": {
-          "content": [
-            {
-              "section#layanan": {
-                "content": [
-                  {
-                    "h1": {
-                      "content": "Layanan Kami"
-                    }
-                  },
-                  {
-                    "p.lead": {
-                      "content": "Kami menawarkan beberapa cara untuk bekerja bersama Kriya B57."
-                    }
-                  },
-                  {
-                    "div#layanan-list": {
-                      "content": [
-                        {
-                          "article.layanan-item": {
-                            "content": [
-                              {
-                                "h2": {
-                                  "content": "Kerajinan Tangan"
-                                }
-                              },
-                              {
-                                "p": {
-                                  "content": "Kami membuat benda-benda kerajinan dari bahan pilihan. Setiap produk dikerjakan dengan tangan, sehingga tiap unit memiliki karakter tersendiri."
-                                }
-                              }
-                            ]
-                          }
-                        },
-                        {
-                          "article.layanan-item": {
-                            "content": [
-                              {
-                                "h2": {
-                                  "content": "Pesanan Khusus"
-                                }
-                              },
-                              {
-                                "p": {
-                                  "content": "Butuh hadiah, suvenir, atau benda dengan ukuran tertentu? Kami menerima pesanan khusus dan akan mendiskusikan bahan, waktu, serta biaya bersama Anda."
-                                }
-                              }
-                            ]
-                          }
-                        },
-                        {
-                          "article.layanan-item": {
-                            "content": [
-                              {
-                                "h2": {
-                                  "content": "Workshop dan Kolaborasi"
-                                }
-                              },
-                              {
-                                "p": {
-                                  "content": "Kami membuka ruang untuk berbagi keterampilan melalui workshop sederhana maupun kolaborasi dengan komunitas dan usaha lokal."
-                                }
-                              }
-                            ]
-                          }
-                        }
-                      ]
-                    }
-                  }
-                ]
-              }
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "portofolio",
-      "route": "/portofolio",
-      "content": {
-        "main": {
-          "content": [
-            {
-              "section#portofolio": {
-                "content": [
-                  {
-                    "h1": {
-                      "content": "Portofolio"
-                    }
-                  },
-                  {
-                    "p.lead": {
-                      "content": "Sebagian karya yang pernah kami kerjakan. Setiap benda punya cerita dan prosesnya sendiri."
-                    }
-                  },
-                  {
-                    "div#karya-grid": {
-                      "content": [
-                        {
-                          "article.karya-item": {
-                            "content": [
-                              {
-                                "h2": {
-                                  "content": "Anyaman Serat Alami"
-                                }
-                              },
-                              {
-                                "p": {
-                                  "content": "Wadah serbaguna dari serat alami, dianyam dengan pola sederhana yang kuat dan ringan."
-                                }
-                              }
-                            ]
-                          }
-                        },
-                        {
-                          "article.karya-item": {
-                            "content": [
-                              {
-                                "h2": {
-                                  "content": "Keramik Tanah Liat"
-                                }
-                              },
-                              {
-                                "p": {
-                                  "content": "Perangkat makan dari tanah liat lokal, dibentuk dan dibakar dengan teknik tradisional."
-                                }
-                              }
-                            ]
-                          }
-                        },
-                        {
-                          "article.karya-item": {
-                            "content": [
-                              {
-                                "h2": {
-                                  "content": "Kayu Ukir"
-                                }
-                              },
-                              {
-                                "p": {
-                                  "content": "Potongan kayu dengan ukiran halus, cocok untuk dekorasi ruang maupun hadiah."
-                                }
-                              }
-                            ]
-                          }
-                        },
-                        {
-                          "article.karya-item": {
-                            "content": [
-                              {
-                                "h2": {
-                                  "content": "Tekstil Tenun"
-                                }
-                              },
-                              {
-                                "p": {
-                                  "content": "Kain tenun dengan warna alami, dibuat dengan alat tenun sederhana."
-                                }
-                              }
-                            ]
-                          }
-                        }
-                      ]
-                    }
-                  }
-                ]
-              }
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "kontak",
-      "route": "/kontak",
-      "content": {
-        "main": {
-          "content": [
-            {
-              "section#kontak": {
-                "content": [
-                  {
-                    "h1": {
-                      "content": "Hubungi Kami"
-                    }
-                  },
-                  {
-                    "p.lead": {
-                      "content": "Isi formulir di bawah ini atau kirim email ke uji@example.com. Kami akan membalas secepatnya."
-                    }
-                  },
-                  {
-                    "div#contact-form": {
-                      "builder": "form",
-                      "content": {
-                        "config": {
-                          "id": "contact",
-                          "multistep": false
-                        },
-                        "schema": [
-                          {
-                            "id": "person",
-                            "title": "Data Diri",
-                            "group": [
-                              {
-                                "type": "text",
-                                "id": "name",
-                                "label": "Nama",
-                                "placeholder": "Nama lengkap"
-                              },
-                              {
-                                "type": "email",
-                                "id": "email",
-                                "label": "Email",
-                                "placeholder": "alamat@email.com"
-                              },
-                              {
-                                "type": "tel",
-                                "id": "phone",
-                                "label": "Nomor Telepon",
-                                "placeholder": "Opsional"
-                              },
-                              {
-                                "type": "textarea",
-                                "id": "message",
-                                "label": "Pesan",
-                                "placeholder": "Tuliskan pertanyaan atau kebutuhan Anda"
-                              }
-                            ]
-                          }
-                        ]
-                      }
-                    }
-                  }
-                ]
-              }
-            }
-          ]
+          }
+        },
+        "section#about": {
+          "content": "<p animation=\"fade-in\">Dibuat oleh pengrajin lokal.</p>"
         }
       }
     }
   ],
   "wizard": {
     "answers": {
-      "confirmation": true,
-      "web-type": "profile",
-      "web-name": "Kriya B57",
-      "contact-email": "uji@example.com",
-      "web-reason": "Ruang karya perajin lokal"
+      "webType": "gallery"
     },
-    "generatedAt": "2026-11-22T22:36:11.767Z"
-  }
+    "generatedAt": "2026-11-10T00:00:00.000Z"
+  },
+  "homepage": {
+    "blueprint": {
+      "id": "home",
+      "route": "/",
+      "sections": [
+        {
+          "id": "hero",
+          "variant": "hero.split",
+          "source": {
+            "table": "homepage:hero",
+            "sheetName": "homepage_hero"
+          },
+          "slots": {
+            "eyebrow": "Eyebrow",
+            "title": "Title",
+            "description": "Description",
+            "media": "Image",
+            "actions": {
+              "label": "CTA Label",
+              "url": "CTA URL"
+            }
+          }
+        },
+        {
+          "id": "faq",
+          "variant": "collection.accordion",
+          "source": {
+            "table": "homepage:faq",
+            "sheetName": "homepage_faq",
+            "filter": {
+              "Published": true
+            },
+            "orderBy": "Order"
+          },
+          "slots": {
+            "title": "Title",
+            "description": "Description"
+          }
+        }
+      ]
+    },
+    "content": {
+      "hero": {
+        "Eyebrow": "Private Trip Keluarga",
+        "Title": "Liburan laut yang tenang dan privat.",
+        "Description": "Kami menyusun perjalanan keluarga dengan kapal sendiri, rute yang ringan, dan pemandu lokal yang mengenal setiap pulau.",
+        "Image": "https://example.test/hero-warna.jpg",
+        "CTA Label": "Pesan Sekarang",
+        "CTA URL": "#contact"
+      },
+      "faq": [
+        {
+          "Title": "Apakah jadwal bisa diubah?",
+          "Description": "Ya, selama operasional belum dibatalkan karena cuaca atau kondisi laut."
+        },
+        {
+          "Title": "Berapa kapasitas satu kapal?",
+          "Description": "Hingga dua belas orang, termasuk anak-anak dan pendamping."
+        }
+      ]
+    }
+  },
+  "data": [
+    {
+      "id": "homepage",
+      "sheet": "homepage_hero",
+      "endpoint": "https://script.google.com/macros/s/AKfycbxDnUpEqJxlmO-EEqAkwVWXIUZtIcmIJOcUbklsG8QDgGtzoSYmwsy6Lq5a5JUvin2ugA/exec",
+      "params": {
+        "apiKey": "CMSpvzlmsvo0ttiepek"
+      }
+    }
+  ]
 };
+
+function homepageKey(column) {
+  const parts = String(column).trim().split(/[^A-Za-z0-9]+/).filter(Boolean);
+  return (parts[0] || "").toLowerCase() + parts.slice(1)
+    .map((part) => part.charAt(0).toUpperCase() + part.slice(1).toLowerCase())
+    .join("");
+}
+
+function homepageRow(record, column) {
+  if (!record || column === undefined || column === null) return "";
+  const key = homepageKey(column);
+  const value = record[key] !== undefined ? record[key] : record[column];
+  return value === undefined || value === null ? "" : value;
+}
+
+function homepageRecords(homepage, id) {
+  const raw = homepage.content ? homepage.content[id] : undefined;
+  if (Array.isArray(raw)) return raw.filter((record) => record && typeof record === "object");
+  return raw && typeof raw === "object" ? [raw] : [];
+}
+
+function homepageItemNodes(slots, record) {
+  const item = {};
+  Object.keys(slots).forEach((slot) => {
+    if (slot === "actions") {
+      item["a.action"] = {
+        attrs: { href: homepageRow(record, slots.actions.url) },
+        content: homepageRow(record, slots.actions.label),
+      };
+    } else if (slot === "media") {
+      item["img.media"] = { attrs: { src: homepageRow(record, slots[slot]), alt: "", loading: "lazy" } };
+    } else if (slot === "title") {
+      item["h3.title"] = { content: homepageRow(record, slots[slot]) };
+    } else {
+      item["p." + slot] = { content: homepageRow(record, slots[slot]) };
+    }
+  });
+  return { "article.item": { content: item } };
+}
+
+function homepageItem(variant, slots, record) {
+  if (variant === "collection.accordion") {
+    return { title: homepageRow(record, slots.title), description: homepageRow(record, slots.description) };
+  }
+  if (variant === "collection.carousel") {
+    return {
+      title: homepageRow(record, slots.title),
+      desc: homepageRow(record, slots.description),
+      image: homepageRow(record, slots.media),
+    };
+  }
+  return homepageItemNodes(slots, record);
+}
+
+function homepageSection(section, records) {
+  const variant = String(section.variant || "");
+  const slots = section.slots || {};
+  const collection = variant.indexOf("collection.") === 0;
+
+  if (collection) {
+    const builder = variant === "collection.accordion" ? "accordion" : variant === "collection.carousel" ? "carousel" : "";
+    if (builder) {
+      // "isRoot" makes the component own the section element; without it the renderer
+      // keeps an empty host div, because nothing mounts a builder that did not ask.
+      const node = { builder: builder, isRoot: true, content: records.map((record) => homepageItem(variant, slots, record)) };
+      return {
+        key: "div#" + section.id,
+        node: node,
+        update: (next) => { node.content = next.map((record) => homepageItem(variant, slots, record)); },
+      };
+    }
+    const tag = variant === "collection.list" ? "ul" : "div";
+    const node = { content: records.map((record) => homepageItemNodes(slots, record)) };
+    return {
+      key: tag + "#" + section.id,
+      node: node,
+      update: (next) => { node.content = next.map((record) => homepageItemNodes(slots, record)); },
+    };
+  }
+
+  const row = records[0] || {};
+  const node = { content: {} };
+  const targets = {};
+
+  Object.keys(slots).forEach((slot) => {
+    const column = slots[slot];
+    if (slot === "actions") {
+      const link = {
+        attrs: { href: homepageRow(row, column.url) },
+        content: homepageRow(row, column.label),
+      };
+      node.content["div.actions"] = { content: { "a.action": link } };
+      targets.actions = link;
+    } else if (slot === "media") {
+      const image = { attrs: { src: homepageRow(row, column), alt: "", loading: "lazy" } };
+      node.content["img.media"] = image;
+      targets.media = image;
+    } else {
+      const tag = slot === "title" ? (section.id === "hero" ? "h1" : "h2") : "p";
+      const element = { content: homepageRow(row, column) };
+      node.content[tag + "." + slot] = element;
+      targets[slot] = element;
+    }
+  });
+
+  return {
+    key: "section#" + section.id,
+    node: node,
+    update: (next) => {
+      const live = next[0] || {};
+      Object.keys(targets).forEach((slot) => {
+        const column = slots[slot];
+        if (slot === "actions") {
+          targets.actions.content = homepageRow(live, column.label);
+          targets.actions.attrs.href = homepageRow(live, column.url);
+        } else if (slot === "media") {
+          targets.media.attrs.src = homepageRow(live, column);
+        } else {
+          targets[slot].content = homepageRow(live, column);
+        }
+      });
+    },
+  };
+}
+
+function compileHomepage(homepage) {
+  const page = {};
+  const sections = [];
+  ((homepage.blueprint && homepage.blueprint.sections) || []).forEach((section) => {
+    const compiled = homepageSection(section, homepageRecords(homepage, section.id));
+    page[compiled.key] = compiled.node;
+    sections.push({ section: section, update: compiled.update });
+  });
+  return { page: page, sections: sections };
+}
+
+function homepageSelect(section, rows) {
+  const source = section.source || {};
+  const filter = source.filter || null;
+  const isPublished = (value) => value === true || value === 1 || /^(true|1)$/i.test(String(value));
+
+  let selected = rows.filter((row) => !filter || Object.keys(filter).every((column) => {
+    if (column === "Published" && filter[column] === true) return isPublished(row.published ?? row.Published);
+    return String(homepageRow(row, column)) === String(filter[column]);
+  }));
+
+  if (source.orderBy) {
+    const index = homepageKey(source.orderBy);
+    selected = selected.slice().sort((left, right) => Number(left[index] ?? 0) - Number(right[index] ?? 0));
+  }
+  return selected;
+}
+
+/**
+ * True when every cell the record carries repeats its own column title — the CMS
+ * answered the header row as data. Measured on the 2026-12-09 live run: the singleton
+ * `homepage_hero` table came back as [labels, row] while the collection
+ * `homepage_faq` came back clean, and a label row bound as content renders the word
+ * "Title" where a hero title belongs.
+ *
+ * The walk runs over the record's own keys, not the field list: the CMS omits empty
+ * cells, so a label row can arrive as a subset of the columns. One unknown or
+ * mismatched key means this is content, not a header.
+ */
+function homepageHeaderRow(record, fields) {
+  if (!record || !Array.isArray(fields) || !fields.length) return false;
+  const titles = {};
+  fields.forEach((field) => {
+    const title = field && field.title !== undefined ? field.title : undefined;
+    if (title === undefined || title === null || title === "") return;
+    titles[homepageKey(title)] = title;
+  });
+  const keys = Object.keys(record);
+  if (!keys.length) return false;
+  let matched = 0;
+  for (const key of keys) {
+    const title = titles[key];
+    if (title === undefined) return false;
+    if (String(record[key]) !== String(title)) return false;
+    matched++;
+  }
+  return matched > 0;
+}
+
+async function homepageHydrate(homepage, source) {
+  if (!source || !source.endpoint) return;
+  const params = source.params || {};
+  const apiKey = params.apiKey ? "&apiKey=" + encodeURIComponent(String(params.apiKey)) : "";
+
+  await Promise.all(homepage.sections.map(async (entry) => {
+    const sheetName = entry.section.source.sheetName;
+    const url = source.endpoint + "?sheetName=" + encodeURIComponent(sheetName) + "&limit=100" + apiKey;
+    try {
+      const response = await fetch(url);
+      const payload = await response.json();
+      if (!payload || payload.success === false || !Array.isArray(payload.data)) return;
+      const live = payload.data.filter((record) => !homepageHeaderRow(record, payload.fields));
+      const rows = homepageSelect(entry.section, live);
+      // An empty source keeps the seed copy: an owner who cleared a table has
+      // edited the site, it has not broken it.
+      if (rows.length) entry.update(rows);
+    } catch (error) {
+      console.warn("[homepage]", sheetName, error);
+    }
+  }));
+}
+
 
 const assets = {
   modules: {
-  "@aio-ui/animations": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.2.4/packages/modules/animations/dist/index.js"),
-  "@aio-ui/base": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.2.4/packages/base/dist/index.js"),
-  "@aio-ui/core": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.2.4/packages/core/dist/index.js"),
-  "@aio-ui/form": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.2.4/packages/components/form/dist/index.js"),
-  "@aio-ui/form/validation-adapter": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.2.4/packages/components/form/dist/adapters/Validation.js"),
-  "@aio-ui/input": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.2.4/packages/components/input/dist/index.js"),
-  "@aio-ui/message": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.2.4/packages/components/message/dist/index.js"),
-  "@aio-ui/router": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.2.4/packages/modules/router/dist/index.js"),
-  "@aio-ui/theme": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.2.4/packages/modules/theme/dist/index.js"),
-  "@aio-ui/theme-default": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.2.4/packages/themes/default/dist/index.js")
+  "@aio-ui/accordion": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.2/packages/components/accordion/dist/index.js"),
+  "@aio-ui/animations": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.2/packages/modules/animations/dist/index.js"),
+  "@aio-ui/base": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.2/packages/base/dist/index.js"),
+  "@aio-ui/carousel": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.2/packages/components/carousel/dist/index.js"),
+  "@aio-ui/core": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.2/packages/core/dist/index.js"),
+  "@aio-ui/http-service": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.2/packages/modules/http-service/dist/index.js"),
+  "@aio-ui/masonry": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.2/packages/components/masonry/dist/index.js"),
+  "@aio-ui/router": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.2/packages/modules/router/dist/index.js"),
+  "@aio-ui/theme": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.2/packages/modules/theme/dist/index.js"),
+  "@aio-ui/theme-default": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.2/packages/themes/default/dist/index.js")
   },
   // Stylesheets are linked in index.html; the registry reads the same specifiers
   // from the injected links, so this map stays empty on purpose.
@@ -473,10 +353,24 @@ const assets = {
 };
 
 const registry = new ComponentRegistry(assets);
-registry.register("form", (data) => { const payload = data?.content ?? data; return { path: "@aio-ui/form", export: "FormBuilder", config: payload?.config, schema: payload?.schema ?? payload, modules: [{ id: "input", path: "@aio-ui/form", export: "inputFormAdapter" }, { id: "message", path: "@aio-ui/message", export: "messageFormAdapter" }, { id: "validation", path: "@aio-ui/form/validation-adapter", export: "validationFormAdapter" }] }; });
-registry.register("message", () => ({ path: "@aio-ui/message" }));
+registry.register("accordion", () => ({ path: "@aio-ui/accordion" }));
+registry.register("carousel", () => ({ path: "@aio-ui/carousel" }));
+registry.register("masonry", () => ({ path: "@aio-ui/masonry" }));
 
 const pages = Object.fromEntries(PRESET.pages.map((page) => [page.id, page.content]));
+
+/**
+ * The homepage page is the blueprint's page: the compiled AST replaces the hand
+ * written one at the same route, so a CMS title edit reaches a node that exists.
+ * Hydration starts here and is awaited before the first render; a slow or failed
+ * source keeps the seed copy already compiled above.
+ */
+const homepage = compileHomepage(PRESET.homepage);
+PRESET.pages.forEach((page) => {
+  if (page.route === PRESET.homepage.blueprint.route) pages[page.id] = homepage.page;
+});
+const homepageReady = homepageHydrate(homepage, (PRESET.data || [])[0]);
+
 
 /**
  * One page definition per route. A node's "builder" names the component the node IS —
@@ -490,20 +384,10 @@ const pages = Object.fromEntries(PRESET.pages.map((page) => [page.id, page.conte
 const pageDefinitions = [
   {
     "route": "home",
-    "requires": []
-  },
-  {
-    "route": "layanan",
-    "requires": []
-  },
-  {
-    "route": "portofolio",
-    "requires": []
-  },
-  {
-    "route": "kontak",
     "requires": [
-      "form"
+      "accordion",
+      "carousel",
+      "masonry"
     ]
   }
 ];
@@ -555,6 +439,7 @@ app
   .registerModule(registry)
   .registerModule(HashRouter)
   .registerModule(DOMRenderer)
+  .registerModule(HttpService, { url: PRESET.data[0].endpoint, cacheEnabled: true })
   .registerModule(AnimationsService);
 
 /**
@@ -567,6 +452,7 @@ app
  */
 const requiredComponents = [...new Set(pageDefinitions.flatMap((definition) => definition.requires))];
 await registry.load(requiredComponents);
+await homepageReady;
 
 /**
  * Generated content links by path (/kontak) — that is how a page is named. The app
