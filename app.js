@@ -5,54 +5,335 @@ import { AnimationsService } from "@aio-ui/animations";
 
 /** Generated from preset.json — edit the preset, not this file. */
 const PRESET = {
-  "id": "warna-homepage",
+  "id": "uji-g70b-rajutan-com",
   "presetSchema": 1,
   "engine": {
-    "range": "^0.1.0",
-    "resolved": "0.1.3"
+    "range": "^0.3.3",
+    "resolved": "0.3.3"
   },
   "model": "gallery",
   "theme": "default",
   "site": {
-    "name": "Warna Trip",
-    "locale": "id"
+    "name": "uji-g70b-rajutan.com",
+    "locale": "id",
+    "tagline": "Rajutan tangan dari perajin desa, dibuat dengan ketekunan dan kehangatan.",
+    "seo": {
+      "title": "Uji G70 Rajutan",
+      "description": "Galeri rajutan tangan karya perajin desa Bandung. Setiap helai membawa cerita ketekunan dan kehangatan karya lokal.",
+      "keywords": [
+        "rajutan tangan",
+        "galeri rajutan",
+        "perajin desa",
+        "rajutan Bandung",
+        "kriya lokal"
+      ]
+    }
   },
   "pages": [
     {
       "id": "home",
       "route": "/",
       "content": {
-        "section#hero": {
+        "main#beranda": {
           "content": {
-            "h1.title": {
-              "attrs": {
-                "animation": "typewriter",
-                "animation-chain": "true"
-              },
-              "content": "Kriya Nusantara"
+            "section#hero": {
+              "content": {
+                "div.hero-inner": {
+                  "content": {
+                    "p.eyebrow": {
+                      "content": "Rajutan Tangan Bandung"
+                    },
+                    "h1.title": {
+                      "content": "Setiap Helai Membawa Cerita",
+                      "attrs": {
+                        "animation": "fade-in"
+                      }
+                    },
+                    "p.description": {
+                      "content": "Galeri rajutan tangan yang merayakan ketekunan dan kehangatan karya lokal. Kami menghubungkan perajin desa dengan Anda yang menghargai karya buatan tangan."
+                    },
+                    "div.actions": {
+                      "content": {
+                        "a.btn-primary": {
+                          "content": "Lihat Karya",
+                          "attrs": {
+                            "href": "/karya"
+                          }
+                        },
+                        "a.btn-secondary": {
+                          "content": "Kenali Kami",
+                          "attrs": {
+                            "href": "/tentang"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
             },
-            "div#masonry": {
-              "builder": "masonry",
-              "content": []
+            "section#tentang-singkat": {
+              "content": {
+                "h2": {
+                  "content": "Tentang Uji G70"
+                },
+                "p": {
+                  "content": "Uji G70 Studio lahir dari kecintaan pada rajutan tangan. Kami bekerja bersama perajin desa di Jawa Barat, memastikan setiap karya dibuat dengan ketekunan dan diberi ruang untuk dikenal lebih luas."
+                },
+                "a": {
+                  "content": "Baca cerita lengkapnya",
+                  "attrs": {
+                    "href": "/tentang"
+                  }
+                }
+              }
             },
-            "div#carousel": {
-              "builder": "carousel",
-              "content": []
+            "section#karya-pilihan": {
+              "content": {
+                "h2": {
+                  "content": "Karya Pilihan"
+                },
+                "p": {
+                  "content": "Beberapa rajutan tangan yang baru selesai dikerjakan perajin kami."
+                },
+                "div#karya-grid": {
+                  "builder": "grid",
+                  "content": {
+                    "div.card": {
+                      "content": {
+                        "h3": {
+                          "content": "Selimut Bayi"
+                        },
+                        "p": {
+                          "content": "Benang katun lembut, aman untuk kulit sensitif."
+                        }
+                      }
+                    }
+                  }
+                },
+                "a": {
+                  "content": "Lihat semua karya",
+                  "attrs": {
+                    "href": "/karya"
+                  }
+                }
+              }
+            },
+            "section#kontak-ajakan": {
+              "content": {
+                "h2": {
+                  "content": "Ingin Memesan atau Berdiskusi?"
+                },
+                "p": {
+                  "content": "Ceritakan kebutuhan Anda, kami bantu carikan rajutan yang tepat."
+                },
+                "a.btn-primary": {
+                  "content": "Hubungi Kami",
+                  "attrs": {
+                    "href": "/tentang#kontak"
+                  }
+                }
+              }
             }
           }
-        },
-        "section#about": {
-          "content": "<p animation=\"fade-in\">Dibuat oleh pengrajin lokal.</p>"
+        }
+      }
+    },
+    {
+      "id": "karya",
+      "route": "/karya",
+      "content": {
+        "main#karya": {
+          "content": {
+            "section#daftar-karya": {
+              "content": {
+                "h1": {
+                  "content": "Galeri Karya"
+                },
+                "p": {
+                  "content": "Kumpulan rajutan tangan dari perajin desa yang bekerja bersama Uji G70 Studio."
+                },
+                "div#karya-grid": {
+                  "builder": "grid",
+                  "content": {
+                    "div.card": {
+                      "content": {
+                        "h2": {
+                          "content": "Bantal Sofa Rajut"
+                        },
+                        "p": {
+                          "content": "Sarung bantal bertekstur, mudah dilepas dan dicuci."
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "karya-detail",
+      "route": "/karya/:slug",
+      "content": {
+        "main#karya-detail": {
+          "content": {
+            "section#detail": {
+              "content": {
+                "h1": {
+                  "content": "Syal Rajut Hangat"
+                },
+                "p": {
+                  "content": "Hubungi kami untuk ketersediaan warna dan waktu pengerjaan."
+                },
+                "h2": {
+                  "content": "Pesan Karya Ini"
+                },
+                "ul": {
+                  "content": {
+                    "li": {
+                      "content": "Keringkan dengan cara dibentangkan, hindari mesin pengering."
+                    }
+                  }
+                },
+                "a.btn-primary": {
+                  "content": "Hubungi Kami",
+                  "attrs": {
+                    "href": "/tentang#kontak"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "tentang",
+      "route": "/tentang",
+      "content": {
+        "main#tentang": {
+          "content": {
+            "section#cerita": {
+              "content": {
+                "h1": {
+                  "content": "Tentang Uji G70"
+                },
+                "p": {
+                  "content": "Kami bekerja bersama perajin di Jawa Barat, memastikan karya mereka mendapat ruang dan apresiasi yang pantas."
+                }
+              }
+            },
+            "section#kontak": {
+              "content": {
+                "h2": {
+                  "content": "Alamat Studio"
+                },
+                "p": {
+                  "content": "Email: g70@example.com"
+                },
+                "div#contact-form": {
+                  "builder": "form",
+                  "content": {
+                    "config": {
+                      "id": "contact",
+                      "multistep": false
+                    },
+                    "schema": [
+                      {
+                        "id": "person",
+                        "title": "Data Diri",
+                        "group": [
+                          {
+                            "type": "text",
+                            "id": "name",
+                            "label": "Nama",
+                            "placeholder": "Nama lengkap"
+                          },
+                          {
+                            "type": "email",
+                            "id": "email",
+                            "label": "Email",
+                            "placeholder": "alamat@email.com"
+                          },
+                          {
+                            "type": "textarea",
+                            "id": "message",
+                            "label": "Pesan",
+                            "placeholder": "Ceritakan kebutuhan Anda"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          }
         }
       }
     }
   ],
-  "wizard": {
-    "answers": {
-      "webType": "gallery"
+  "data": [
+    {
+      "id": "site",
+      "sheet": "site",
+      "endpoint": "https://script.google.com/macros/s/AKfycbxBcd3ba_HZedmGFELhgKqqQN5DAwpOZtwgL-BX_oPpRTEmTYHqE1n6AL5YD1VAoL7l/exec",
+      "params": {
+        "apiKey": "CMSvgk4prdy2t1mhbqv"
+      }
     },
-    "generatedAt": "2026-11-10T00:00:00.000Z"
-  },
+    {
+      "id": "content",
+      "sheet": "content",
+      "endpoint": "https://script.google.com/macros/s/AKfycbxBcd3ba_HZedmGFELhgKqqQN5DAwpOZtwgL-BX_oPpRTEmTYHqE1n6AL5YD1VAoL7l/exec",
+      "params": {
+        "apiKey": "CMSvgk4prdy2t1mhbqv"
+      }
+    },
+    {
+      "id": "homepage_hero",
+      "sheet": "homepage_hero",
+      "endpoint": "https://script.google.com/macros/s/AKfycbxBcd3ba_HZedmGFELhgKqqQN5DAwpOZtwgL-BX_oPpRTEmTYHqE1n6AL5YD1VAoL7l/exec",
+      "params": {
+        "apiKey": "CMSvgk4prdy2t1mhbqv"
+      }
+    },
+    {
+      "id": "homepage_about",
+      "sheet": "homepage_about",
+      "endpoint": "https://script.google.com/macros/s/AKfycbxBcd3ba_HZedmGFELhgKqqQN5DAwpOZtwgL-BX_oPpRTEmTYHqE1n6AL5YD1VAoL7l/exec",
+      "params": {
+        "apiKey": "CMSvgk4prdy2t1mhbqv"
+      }
+    },
+    {
+      "id": "homepage_benefits",
+      "sheet": "homepage_benefits",
+      "endpoint": "https://script.google.com/macros/s/AKfycbxBcd3ba_HZedmGFELhgKqqQN5DAwpOZtwgL-BX_oPpRTEmTYHqE1n6AL5YD1VAoL7l/exec",
+      "params": {
+        "apiKey": "CMSvgk4prdy2t1mhbqv"
+      }
+    },
+    {
+      "id": "homepage_faq",
+      "sheet": "homepage_faq",
+      "endpoint": "https://script.google.com/macros/s/AKfycbxBcd3ba_HZedmGFELhgKqqQN5DAwpOZtwgL-BX_oPpRTEmTYHqE1n6AL5YD1VAoL7l/exec",
+      "params": {
+        "apiKey": "CMSvgk4prdy2t1mhbqv"
+      }
+    },
+    {
+      "id": "homepage_cta",
+      "sheet": "homepage_cta",
+      "endpoint": "https://script.google.com/macros/s/AKfycbxBcd3ba_HZedmGFELhgKqqQN5DAwpOZtwgL-BX_oPpRTEmTYHqE1n6AL5YD1VAoL7l/exec",
+      "params": {
+        "apiKey": "CMSvgk4prdy2t1mhbqv"
+      }
+    }
+  ],
   "homepage": {
     "blueprint": {
       "id": "home",
@@ -77,54 +358,137 @@ const PRESET = {
           }
         },
         {
+          "id": "about",
+          "variant": "content.image-right",
+          "source": {
+            "table": "homepage:about",
+            "sheetName": "homepage_about"
+          },
+          "slots": {
+            "title": "Title",
+            "description": "Description",
+            "media": "Image"
+          }
+        },
+        {
+          "id": "benefits",
+          "variant": "collection.grid",
+          "source": {
+            "table": "homepage:benefits",
+            "sheetName": "homepage_benefits",
+            "orderBy": "Order",
+            "filter": {
+              "Published": true
+            }
+          },
+          "slots": {
+            "title": "Title",
+            "description": "Description",
+            "media": "Image"
+          }
+        },
+        {
           "id": "faq",
           "variant": "collection.accordion",
           "source": {
             "table": "homepage:faq",
             "sheetName": "homepage_faq",
+            "orderBy": "Order",
             "filter": {
               "Published": true
-            },
-            "orderBy": "Order"
+            }
           },
           "slots": {
             "title": "Title",
             "description": "Description"
+          }
+        },
+        {
+          "id": "cta",
+          "variant": "cta.banner",
+          "source": {
+            "table": "homepage:cta",
+            "sheetName": "homepage_cta"
+          },
+          "slots": {
+            "title": "Title",
+            "description": "Description",
+            "actions": {
+              "label": "CTA Label",
+              "url": "CTA URL"
+            }
           }
         }
       ]
     },
     "content": {
       "hero": {
-        "Eyebrow": "Private Trip Keluarga",
-        "Title": "Liburan laut yang tenang dan privat.",
-        "Description": "Kami menyusun perjalanan keluarga dengan kapal sendiri, rute yang ringan, dan pemandu lokal yang mengenal setiap pulau.",
-        "Image": "https://example.test/hero-warna.jpg",
-        "CTA Label": "Pesan Sekarang",
-        "CTA URL": "#contact"
+        "Eyebrow": "Rajutan Tangan Bandung",
+        "Title": "Setiap Helai Membawa Cerita",
+        "Description": "Galeri rajutan tangan yang merayakan ketekunan dan kehangatan karya lokal. Kami menghubungkan perajin desa dengan Anda yang menghargai karya buatan tangan.",
+        "Image": "Rajutan tangan perajin desa",
+        "CTA Label": "Lihat Karya",
+        "CTA URL": "/karya"
       },
-      "faq": [
+      "about": {
+        "Title": "Tentang Uji G70",
+        "Description": "Uji G70 Studio lahir dari kecintaan pada rajutan tangan. Kami bekerja bersama perajin desa di Jawa Barat, memastikan setiap karya dibuat dengan ketekunan dan diberi ruang untuk dikenal lebih luas.",
+        "Image": "Perajin merajut di rumah"
+      },
+      "benefits": [
         {
-          "Title": "Apakah jadwal bisa diubah?",
-          "Description": "Ya, selama operasional belum dibatalkan karena cuaca atau kondisi laut."
+          "Title": "Dibuat Tangan",
+          "Description": "Setiap karya dikerjakan tangan, bukan mesin, sehingga punya karakter unik.",
+          "Image": "Tangan merajut"
         },
         {
-          "Title": "Berapa kapasitas satu kapal?",
-          "Description": "Hingga dua belas orang, termasuk anak-anak dan pendamping."
+          "Title": "Perajin Desa",
+          "Description": "Kami bekerja langsung dengan perajin desa dan memberi upah yang adil.",
+          "Image": "Perajin desa"
+        },
+        {
+          "Title": "Bahan Alami",
+          "Description": "Wol dan katun pilihan yang nyaman dipakai sehari-hari.",
+          "Image": "Gulungan benang"
         }
-      ]
-    }
-  },
-  "data": [
-    {
-      "id": "homepage",
-      "sheet": "homepage_hero",
-      "endpoint": "https://script.google.com/macros/s/AKfycbxDnUpEqJxlmO-EEqAkwVWXIUZtIcmIJOcUbklsG8QDgGtzoSYmwsy6Lq5a5JUvin2ugA/exec",
-      "params": {
-        "apiKey": "CMSpvzlmsvo0ttiepek"
+      ],
+      "faq": [
+        {
+          "Title": "Berapa lama waktu pengerjaan?",
+          "Description": "Tergantung kerumitan, umumnya satu hingga tiga minggu."
+        },
+        {
+          "Title": "Bisa pesan warna khusus?",
+          "Description": "Bisa, hubungi kami untuk ketersediaan benang dan warna."
+        },
+        {
+          "Title": "Apakah bisa dikirim ke luar kota?",
+          "Description": "Ya, kami mengirim ke seluruh Indonesia melalui jasa ekspedisi."
+        }
+      ],
+      "cta": {
+        "Title": "Ingin Memesan atau Berdiskusi?",
+        "Description": "Ceritakan kebutuhan Anda, kami bantu carikan rajutan yang tepat.",
+        "CTA Label": "Hubungi Kami",
+        "CTA URL": "/tentang#kontak"
       }
     }
-  ]
+  },
+  "wizard": {
+    "answers": {
+      "confirmation": true,
+      "web-type": "gallery",
+      "web-name": "uji-g70b-rajutan.com",
+      "web-reason": "Galeri rajutan tangan yang merayakan ketekunan dan kehangatan karya lokal. Setiap helai membawa cerita perajin desa yang layak dikenal lebih luas.",
+      "web-author": "Uji G70",
+      "contact-email": "g70@example.com",
+      "contact-company": "Uji G70 Studio",
+      "address-jalan": "Jl. Rajut No. 7",
+      "address-kota": "Bandung",
+      "address-propinsi": "Jawa Barat"
+    },
+    "generatedAt": "2026-12-10T16:23:36.726Z"
+  }
 };
 
 function homepageKey(column) {
@@ -336,16 +700,19 @@ async function homepageHydrate(homepage, source) {
 
 const assets = {
   modules: {
-  "@aio-ui/accordion": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.2/packages/components/accordion/dist/index.js"),
-  "@aio-ui/animations": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.2/packages/modules/animations/dist/index.js"),
-  "@aio-ui/base": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.2/packages/base/dist/index.js"),
-  "@aio-ui/carousel": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.2/packages/components/carousel/dist/index.js"),
-  "@aio-ui/core": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.2/packages/core/dist/index.js"),
-  "@aio-ui/http-service": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.2/packages/modules/http-service/dist/index.js"),
-  "@aio-ui/masonry": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.2/packages/components/masonry/dist/index.js"),
-  "@aio-ui/router": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.2/packages/modules/router/dist/index.js"),
-  "@aio-ui/theme": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.2/packages/modules/theme/dist/index.js"),
-  "@aio-ui/theme-default": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.2/packages/themes/default/dist/index.js")
+  "@aio-ui/accordion": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.3/accordion.js"),
+  "@aio-ui/animations": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.3/animations.js"),
+  "@aio-ui/base": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.3/base.js"),
+  "@aio-ui/core": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.3/core.js"),
+  "@aio-ui/form": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.3/form.js"),
+  "@aio-ui/form/validation-adapter": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.3/form/validation-adapter.js"),
+  "@aio-ui/grid": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.3/grid.js"),
+  "@aio-ui/http-service": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.3/http-service.js"),
+  "@aio-ui/input": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.3/input.js"),
+  "@aio-ui/message": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.3/message.js"),
+  "@aio-ui/router": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.3/router.js"),
+  "@aio-ui/theme": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.3/theme.js"),
+  "@aio-ui/theme-default": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.3/theme-default.js")
   },
   // Stylesheets are linked in index.html; the registry reads the same specifiers
   // from the injected links, so this map stays empty on purpose.
@@ -354,8 +721,9 @@ const assets = {
 
 const registry = new ComponentRegistry(assets);
 registry.register("accordion", () => ({ path: "@aio-ui/accordion" }));
-registry.register("carousel", () => ({ path: "@aio-ui/carousel" }));
-registry.register("masonry", () => ({ path: "@aio-ui/masonry" }));
+registry.register("form", (data) => { const payload = data?.content ?? data; return { path: "@aio-ui/form", export: "FormBuilder", config: payload?.config, schema: payload?.schema ?? payload, modules: [{ id: "input", path: "@aio-ui/form", export: "inputFormAdapter" }, { id: "message", path: "@aio-ui/message", export: "messageFormAdapter" }, { id: "validation", path: "@aio-ui/form/validation-adapter", export: "validationFormAdapter" }] }; });
+registry.register("grid", () => ({ path: "@aio-ui/grid" }));
+registry.register("message", () => ({ path: "@aio-ui/message" }));
 
 const pages = Object.fromEntries(PRESET.pages.map((page) => [page.id, page.content]));
 
@@ -386,8 +754,23 @@ const pageDefinitions = [
     "route": "home",
     "requires": [
       "accordion",
-      "carousel",
-      "masonry"
+      "grid"
+    ]
+  },
+  {
+    "route": "karya",
+    "requires": [
+      "grid"
+    ]
+  },
+  {
+    "route": "karya-detail",
+    "requires": []
+  },
+  {
+    "route": "tentang",
+    "requires": [
+      "form"
     ]
   }
 ];
