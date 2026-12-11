@@ -5,7 +5,7 @@ import { AnimationsService } from "@aio-ui/animations";
 
 /** Generated from preset.json — edit the preset, not this file. */
 const PRESET = {
-  "id": "uji-g70b-rajutan-com",
+  "id": "uji-b79-rajutan-com",
   "presetSchema": 1,
   "engine": {
     "range": "^0.3.3",
@@ -14,18 +14,18 @@ const PRESET = {
   "model": "gallery",
   "theme": "default",
   "site": {
-    "name": "uji-g70b-rajutan.com",
+    "name": "uji-b79-rajutan.com",
     "locale": "id",
-    "tagline": "Rajutan tangan dari perajin desa, dibuat dengan ketekunan dan kehangatan.",
+    "tagline": "Karya rajut dan tenun tangan berjiwa dari perajin Coblong Bandung.",
     "seo": {
-      "title": "Uji G70 Rajutan",
-      "description": "Galeri rajutan tangan karya perajin desa Bandung. Setiap helai membawa cerita ketekunan dan kehangatan karya lokal.",
+      "title": "Uji B79 Studio - Galeri Rajutan Tangan Bandung",
+      "description": "Galeri rajutan dan tenun tangan dari perajin Dago, Coblong, Kota Bandung dengan cerita hangat di balik setiap helai benang.",
       "keywords": [
-        "rajutan tangan",
-        "galeri rajutan",
-        "perajin desa",
-        "rajutan Bandung",
-        "kriya lokal"
+        "galeri rajut",
+        "tenun tangan",
+        "kerajinan bandung",
+        "rajutan coblong",
+        "handmade knit"
       ]
     }
   },
@@ -34,108 +34,103 @@ const PRESET = {
       "id": "home",
       "route": "/",
       "content": {
-        "main#beranda": {
-          "content": {
-            "section#hero": {
-              "content": {
-                "div.hero-inner": {
-                  "content": {
-                    "p.eyebrow": {
-                      "content": "Rajutan Tangan Bandung"
-                    },
-                    "h1.title": {
-                      "content": "Setiap Helai Membawa Cerita",
-                      "attrs": {
-                        "animation": "fade-in"
-                      }
-                    },
-                    "p.description": {
-                      "content": "Galeri rajutan tangan yang merayakan ketekunan dan kehangatan karya lokal. Kami menghubungkan perajin desa dengan Anda yang menghargai karya buatan tangan."
-                    },
-                    "div.actions": {
-                      "content": {
+        "main#home-page": {
+          "content": [
+            {
+              "div#hero-banner": {
+                "builder": "section",
+                "content": {
+                  "div.hero-inner": {
+                    "content": [
+                      {
+                        "p.eyebrow": {
+                          "content": "Karya Autentik Dari Hati"
+                        }
+                      },
+                      {
+                        "h1.title": {
+                          "content": "Setiap Helai Benang Menyimpan Kisah",
+                          "attrs": {
+                            "animation": "fade-in"
+                          }
+                        }
+                      },
+                      {
+                        "p.lead": {
+                          "content": "Karya rajut dan tenun tangan dari Coblong, Bandung dengan sentuhan kehangatan tradisi."
+                        }
+                      },
+                      {
                         "a.btn-primary": {
-                          "content": "Lihat Karya",
+                          "content": "Lihat Galeri",
                           "attrs": {
                             "href": "/karya"
                           }
-                        },
-                        "a.btn-secondary": {
-                          "content": "Kenali Kami",
-                          "attrs": {
-                            "href": "/tentang"
-                          }
                         }
                       }
-                    }
+                    ]
                   }
                 }
               }
             },
-            "section#tentang-singkat": {
-              "content": {
-                "h2": {
-                  "content": "Tentang Uji G70"
-                },
-                "p": {
-                  "content": "Uji G70 Studio lahir dari kecintaan pada rajutan tangan. Kami bekerja bersama perajin desa di Jawa Barat, memastikan setiap karya dibuat dengan ketekunan dan diberi ruang untuk dikenal lebih luas."
-                },
-                "a": {
-                  "content": "Baca cerita lengkapnya",
-                  "attrs": {
-                    "href": "/tentang"
-                  }
-                }
-              }
-            },
-            "section#karya-pilihan": {
-              "content": {
-                "h2": {
-                  "content": "Karya Pilihan"
-                },
-                "p": {
-                  "content": "Beberapa rajutan tangan yang baru selesai dikerjakan perajin kami."
-                },
-                "div#karya-grid": {
-                  "builder": "grid",
-                  "content": {
-                    "div.card": {
-                      "content": {
-                        "h3": {
-                          "content": "Selimut Bayi"
-                        },
-                        "p": {
-                          "content": "Benang katun lembut, aman untuk kulit sensitif."
+            {
+              "div#featured-works": {
+                "builder": "section",
+                "content": {
+                  "div.container": {
+                    "content": [
+                      {
+                        "h2.section-title": {
+                          "content": "Karya Unggulan"
+                        }
+                      },
+                      {
+                        "div#featured-grid": {
+                          "builder": "grid",
+                          "content": [
+                            {
+                              "div.card-preview-1": {
+                                "builder": "article",
+                                "content": [
+                                  {
+                                    "h3.item-title": {
+                                      "content": "Syal Tenun Dago"
+                                    }
+                                  },
+                                  {
+                                    "p.item-desc": {
+                                      "content": "Rajutan serat wol alami bertekstur lembut dengan palet warna tanah."
+                                    }
+                                  }
+                                ]
+                              }
+                            },
+                            {
+                              "div.card-preview-2": {
+                                "builder": "article",
+                                "content": [
+                                  {
+                                    "h3.item-title": {
+                                      "content": "Selimut Rajut Kabut Coblong"
+                                    }
+                                  },
+                                  {
+                                    "p.item-desc": {
+                                      "content": "Tenunan tangan yang hangat, terinspirasi sejuknya udara pagi Bandung."
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ]
                         }
                       }
-                    }
-                  }
-                },
-                "a": {
-                  "content": "Lihat semua karya",
-                  "attrs": {
-                    "href": "/karya"
-                  }
-                }
-              }
-            },
-            "section#kontak-ajakan": {
-              "content": {
-                "h2": {
-                  "content": "Ingin Memesan atau Berdiskusi?"
-                },
-                "p": {
-                  "content": "Ceritakan kebutuhan Anda, kami bantu carikan rajutan yang tepat."
-                },
-                "a.btn-primary": {
-                  "content": "Hubungi Kami",
-                  "attrs": {
-                    "href": "/tentang#kontak"
+                    ]
                   }
                 }
               }
             }
-          }
+          ]
         }
       }
     },
@@ -143,30 +138,109 @@ const PRESET = {
       "id": "karya",
       "route": "/karya",
       "content": {
-        "main#karya": {
+        "main#karya-page": {
           "content": {
-            "section#daftar-karya": {
+            "div#karya-list": {
+              "builder": "section",
               "content": {
-                "h1": {
-                  "content": "Galeri Karya"
-                },
-                "p": {
-                  "content": "Kumpulan rajutan tangan dari perajin desa yang bekerja bersama Uji G70 Studio."
-                },
-                "div#karya-grid": {
-                  "builder": "grid",
-                  "content": {
-                    "div.card": {
-                      "content": {
-                        "h2": {
-                          "content": "Bantal Sofa Rajut"
-                        },
-                        "p": {
-                          "content": "Sarung bantal bertekstur, mudah dilepas dan dicuci."
+                "div.container": {
+                  "content": [
+                    {
+                      "h1.page-title": {
+                        "content": "Galeri Karya Rajut & Tenun",
+                        "attrs": {
+                          "animation": "fade-in"
                         }
                       }
+                    },
+                    {
+                      "p.subhead": {
+                        "content": "Setiap karya dibuat manual oleh tangan terampil perajin lokal di Coblong, Bandung."
+                      }
+                    },
+                    {
+                      "div#grid-karya": {
+                        "builder": "grid",
+                        "content": [
+                          {
+                            "div.item-karya-1": {
+                              "builder": "article",
+                              "content": [
+                                {
+                                  "h2.title": {
+                                    "content": "Syal Tenun Dago"
+                                  }
+                                },
+                                {
+                                  "p.desc": {
+                                    "content": "Ditenun dengan serat kapas alami bernuansa abu kabut khas pegunungan."
+                                  }
+                                },
+                                {
+                                  "a.link": {
+                                    "content": "Lihat Cerita & Detail",
+                                    "attrs": {
+                                      "href": "/karya/syal-tenun-dago"
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          },
+                          {
+                            "div.item-karya-2": {
+                              "builder": "article",
+                              "content": [
+                                {
+                                  "h2.title": {
+                                    "content": "Selimut Rajut Coblong"
+                                  }
+                                },
+                                {
+                                  "p.desc": {
+                                    "content": "Pola rajutan tradisional bertekstur tebal menghadirkan kenyamanan istimewa."
+                                  }
+                                },
+                                {
+                                  "a.link": {
+                                    "content": "Lihat Cerita & Detail",
+                                    "attrs": {
+                                      "href": "/karya/selimut-rajut-coblong"
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          },
+                          {
+                            "div.item-karya-3": {
+                              "builder": "article",
+                              "content": [
+                                {
+                                  "h2.title": {
+                                    "content": "Taplak Meja Etnik Bandung"
+                                  }
+                                },
+                                {
+                                  "p.desc": {
+                                    "content": "Perpaduan aksen tenun geometris dengan warna pewarna alam ramah lingkungan."
+                                  }
+                                },
+                                {
+                                  "a.link": {
+                                    "content": "Lihat Cerita & Detail",
+                                    "attrs": {
+                                      "href": "/karya/taplak-meja-etnik-bandung"
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          }
+                        ]
+                      }
                     }
-                  }
+                  ]
                 }
               }
             }
@@ -178,33 +252,55 @@ const PRESET = {
       "id": "karya-detail",
       "route": "/karya/:slug",
       "content": {
-        "main#karya-detail": {
+        "main#karya-detail-page": {
           "content": {
-            "section#detail": {
-              "content": {
-                "h1": {
-                  "content": "Syal Rajut Hangat"
-                },
-                "p": {
-                  "content": "Hubungi kami untuk ketersediaan warna dan waktu pengerjaan."
-                },
-                "h2": {
-                  "content": "Pesan Karya Ini"
-                },
-                "ul": {
-                  "content": {
-                    "li": {
-                      "content": "Keringkan dengan cara dibentangkan, hindari mesin pengering."
+            "div#detail-container": {
+              "builder": "article",
+              "content": [
+                {
+                  "h1.detail-title": {
+                    "content": "Kisah di Balik Karya",
+                    "attrs": {
+                      "animation": "fade-in"
                     }
                   }
                 },
-                "a.btn-primary": {
-                  "content": "Hubungi Kami",
-                  "attrs": {
-                    "href": "/tentang#kontak"
+                {
+                  "p.detail-intro": {
+                    "content": "Setiap helai rajutan melewati proses pemintalan dan perajutan manual selama puluhan jam oleh ibu-ibu perajin Coblong."
+                  }
+                },
+                {
+                  "div#detail-spec": {
+                    "builder": "section",
+                    "content": [
+                      {
+                        "h2.spec-heading": {
+                          "content": "Karakteristik & Material"
+                        }
+                      },
+                      {
+                        "p.material": {
+                          "content": "Material: Serat benang katun bambu dan wol lokal pilihan dengan pewarna alami."
+                        }
+                      },
+                      {
+                        "p.origin": {
+                          "content": "Asal: Studio Uji B79, Coblong, Kota Bandung, Jawa Barat."
+                        }
+                      },
+                      {
+                        "a.back-btn": {
+                          "content": "← Kembali ke Koleksi",
+                          "attrs": {
+                            "href": "/karya"
+                          }
+                        }
+                      }
+                    ]
                   }
                 }
-              }
+              ]
             }
           }
         }
@@ -214,64 +310,96 @@ const PRESET = {
       "id": "tentang",
       "route": "/tentang",
       "content": {
-        "main#tentang": {
-          "content": {
-            "section#cerita": {
-              "content": {
-                "h1": {
-                  "content": "Tentang Uji G70"
-                },
-                "p": {
-                  "content": "Kami bekerja bersama perajin di Jawa Barat, memastikan karya mereka mendapat ruang dan apresiasi yang pantas."
+        "main#about-contact-page": {
+          "content": [
+            {
+              "div#about-us": {
+                "builder": "section",
+                "content": {
+                  "div.about-wrapper": {
+                    "content": [
+                      {
+                        "h1.about-title": {
+                          "content": "Tentang Uji B79 Studio",
+                          "attrs": {
+                            "animation": "fade-in"
+                          }
+                        }
+                      },
+                      {
+                        "p.story-p1": {
+                          "content": "Uji B79 Studio didirikan oleh Uji B79 sebagai wadah kreasi rajutan tangan perajin desa di Bandung. Kami percaya setiap rajutan dan tenunan membawa kehangatan, ketenangan, serta cerita bermakna."
+                        }
+                      },
+                      {
+                        "p.address-info": {
+                          "content": "Studio kami berlokasi di Jl. Rajut No. 79, Kelurahan Dago, Kecamatan Coblong, Kota Bandung, Jawa Barat (40135)."
+                        }
+                      }
+                    ]
+                  }
                 }
               }
             },
-            "section#kontak": {
-              "content": {
-                "h2": {
-                  "content": "Alamat Studio"
-                },
-                "p": {
-                  "content": "Email: g70@example.com"
-                },
-                "div#contact-form": {
-                  "builder": "form",
-                  "content": {
-                    "config": {
-                      "id": "contact",
-                      "multistep": false
-                    },
-                    "schema": [
+            {
+              "div#contact-section": {
+                "builder": "section",
+                "content": {
+                  "div.contact-container": {
+                    "content": [
                       {
-                        "id": "person",
-                        "title": "Data Diri",
-                        "group": [
-                          {
-                            "type": "text",
-                            "id": "name",
-                            "label": "Nama",
-                            "placeholder": "Nama lengkap"
-                          },
-                          {
-                            "type": "email",
-                            "id": "email",
-                            "label": "Email",
-                            "placeholder": "alamat@email.com"
-                          },
-                          {
-                            "type": "textarea",
-                            "id": "message",
-                            "label": "Pesan",
-                            "placeholder": "Ceritakan kebutuhan Anda"
+                        "h2.contact-heading": {
+                          "content": "Hubungi Kami"
+                        }
+                      },
+                      {
+                        "p.contact-desc": {
+                          "content": "Tertarik dengan karya kami atau ingin berkolaborasi? Kirimkan pesan melalui formulir di bawah ini."
+                        }
+                      },
+                      {
+                        "div#contact-form": {
+                          "builder": "form",
+                          "content": {
+                            "config": {
+                              "id": "contact-b79",
+                              "multistep": false
+                            },
+                            "schema": [
+                              {
+                                "id": "pengirim",
+                                "title": "Informasi Pengirim",
+                                "group": [
+                                  {
+                                    "type": "text",
+                                    "id": "name",
+                                    "label": "Nama Lengkap",
+                                    "placeholder": "Tuliskan nama Anda"
+                                  },
+                                  {
+                                    "type": "email",
+                                    "id": "email",
+                                    "label": "Alamat Email",
+                                    "placeholder": "nama@domain.com"
+                                  },
+                                  {
+                                    "type": "textarea",
+                                    "id": "message",
+                                    "label": "Pesan atau Pertanyaan",
+                                    "placeholder": "Tuliskan kebutuhan atau pesan Anda untuk studio kami"
+                                  }
+                                ]
+                              }
+                            ]
                           }
-                        ]
+                        }
                       }
                     ]
                   }
                 }
               }
             }
-          }
+          ]
         }
       }
     }
@@ -280,57 +408,49 @@ const PRESET = {
     {
       "id": "site",
       "sheet": "site",
-      "endpoint": "https://script.google.com/macros/s/AKfycbxBcd3ba_HZedmGFELhgKqqQN5DAwpOZtwgL-BX_oPpRTEmTYHqE1n6AL5YD1VAoL7l/exec",
+      "endpoint": "https://script.google.com/macros/s/AKfycbyd-VMN3dthTZstk8CrQNJkJUuQKgroV51974v2lJFrurqxLzPOPzTzhkwytHlsvwA/exec",
       "params": {
-        "apiKey": "CMSvgk4prdy2t1mhbqv"
+        "apiKey": "CMSe9qo8nejzkj0v6xx"
       }
     },
     {
       "id": "content",
       "sheet": "content",
-      "endpoint": "https://script.google.com/macros/s/AKfycbxBcd3ba_HZedmGFELhgKqqQN5DAwpOZtwgL-BX_oPpRTEmTYHqE1n6AL5YD1VAoL7l/exec",
+      "endpoint": "https://script.google.com/macros/s/AKfycbyd-VMN3dthTZstk8CrQNJkJUuQKgroV51974v2lJFrurqxLzPOPzTzhkwytHlsvwA/exec",
       "params": {
-        "apiKey": "CMSvgk4prdy2t1mhbqv"
+        "apiKey": "CMSe9qo8nejzkj0v6xx"
       }
     },
     {
       "id": "homepage_hero",
       "sheet": "homepage_hero",
-      "endpoint": "https://script.google.com/macros/s/AKfycbxBcd3ba_HZedmGFELhgKqqQN5DAwpOZtwgL-BX_oPpRTEmTYHqE1n6AL5YD1VAoL7l/exec",
+      "endpoint": "https://script.google.com/macros/s/AKfycbyd-VMN3dthTZstk8CrQNJkJUuQKgroV51974v2lJFrurqxLzPOPzTzhkwytHlsvwA/exec",
       "params": {
-        "apiKey": "CMSvgk4prdy2t1mhbqv"
+        "apiKey": "CMSe9qo8nejzkj0v6xx"
       }
     },
     {
       "id": "homepage_about",
       "sheet": "homepage_about",
-      "endpoint": "https://script.google.com/macros/s/AKfycbxBcd3ba_HZedmGFELhgKqqQN5DAwpOZtwgL-BX_oPpRTEmTYHqE1n6AL5YD1VAoL7l/exec",
+      "endpoint": "https://script.google.com/macros/s/AKfycbyd-VMN3dthTZstk8CrQNJkJUuQKgroV51974v2lJFrurqxLzPOPzTzhkwytHlsvwA/exec",
       "params": {
-        "apiKey": "CMSvgk4prdy2t1mhbqv"
-      }
-    },
-    {
-      "id": "homepage_benefits",
-      "sheet": "homepage_benefits",
-      "endpoint": "https://script.google.com/macros/s/AKfycbxBcd3ba_HZedmGFELhgKqqQN5DAwpOZtwgL-BX_oPpRTEmTYHqE1n6AL5YD1VAoL7l/exec",
-      "params": {
-        "apiKey": "CMSvgk4prdy2t1mhbqv"
+        "apiKey": "CMSe9qo8nejzkj0v6xx"
       }
     },
     {
       "id": "homepage_faq",
       "sheet": "homepage_faq",
-      "endpoint": "https://script.google.com/macros/s/AKfycbxBcd3ba_HZedmGFELhgKqqQN5DAwpOZtwgL-BX_oPpRTEmTYHqE1n6AL5YD1VAoL7l/exec",
+      "endpoint": "https://script.google.com/macros/s/AKfycbyd-VMN3dthTZstk8CrQNJkJUuQKgroV51974v2lJFrurqxLzPOPzTzhkwytHlsvwA/exec",
       "params": {
-        "apiKey": "CMSvgk4prdy2t1mhbqv"
+        "apiKey": "CMSe9qo8nejzkj0v6xx"
       }
     },
     {
       "id": "homepage_cta",
       "sheet": "homepage_cta",
-      "endpoint": "https://script.google.com/macros/s/AKfycbxBcd3ba_HZedmGFELhgKqqQN5DAwpOZtwgL-BX_oPpRTEmTYHqE1n6AL5YD1VAoL7l/exec",
+      "endpoint": "https://script.google.com/macros/s/AKfycbyd-VMN3dthTZstk8CrQNJkJUuQKgroV51974v2lJFrurqxLzPOPzTzhkwytHlsvwA/exec",
       "params": {
-        "apiKey": "CMSvgk4prdy2t1mhbqv"
+        "apiKey": "CMSe9qo8nejzkj0v6xx"
       }
     }
   ],
@@ -359,27 +479,10 @@ const PRESET = {
         },
         {
           "id": "about",
-          "variant": "content.image-right",
+          "variant": "content.image-left",
           "source": {
             "table": "homepage:about",
             "sheetName": "homepage_about"
-          },
-          "slots": {
-            "title": "Title",
-            "description": "Description",
-            "media": "Image"
-          }
-        },
-        {
-          "id": "benefits",
-          "variant": "collection.grid",
-          "source": {
-            "table": "homepage:benefits",
-            "sheetName": "homepage_benefits",
-            "orderBy": "Order",
-            "filter": {
-              "Published": true
-            }
           },
           "slots": {
             "title": "Title",
@@ -405,7 +508,7 @@ const PRESET = {
         },
         {
           "id": "cta",
-          "variant": "cta.banner",
+          "variant": "cta.centered",
           "source": {
             "table": "homepage:cta",
             "sheetName": "homepage_cta"
@@ -423,54 +526,37 @@ const PRESET = {
     },
     "content": {
       "hero": {
-        "Eyebrow": "Rajutan Tangan Bandung",
-        "Title": "Setiap Helai Membawa Cerita",
-        "Description": "Galeri rajutan tangan yang merayakan ketekunan dan kehangatan karya lokal. Kami menghubungkan perajin desa dengan Anda yang menghargai karya buatan tangan.",
-        "Image": "Rajutan tangan perajin desa",
-        "CTA Label": "Lihat Karya",
+        "Eyebrow": "Karya Autentik Dari Hati",
+        "Title": "Setiap Helai Benang Menyimpan Kisah",
+        "Description": "Galeri rajutan dan tenun tangan karya perajin desa Coblong, Bandung, menghadirkan estetika hangat dan dedikasi pada ketelitian tradisional.",
+        "Image": "https://images.unsplash.com/photo-1584992236310-6edddc08acff?auto=format&fit=crop&w=1000&q=80",
+        "CTA Label": "Jelajahi Karya",
         "CTA URL": "/karya"
       },
       "about": {
-        "Title": "Tentang Uji G70",
-        "Description": "Uji G70 Studio lahir dari kecintaan pada rajutan tangan. Kami bekerja bersama perajin desa di Jawa Barat, memastikan setiap karya dibuat dengan ketekunan dan diberi ruang untuk dikenal lebih luas.",
-        "Image": "Perajin merajut di rumah"
+        "Title": "Dedikasi Perajin Bandung",
+        "Description": "Uji B79 Studio lahir dari kecintaan pada teknik rajut dan tenun manual. Beralamat di Jl. Rajut No. 79 Coblong, kami merajut setiap benang menjadi karya fungsional penuh makna.",
+        "Image": "https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?auto=format&fit=crop&w=1000&q=80"
       },
-      "benefits": [
-        {
-          "Title": "Dibuat Tangan",
-          "Description": "Setiap karya dikerjakan tangan, bukan mesin, sehingga punya karakter unik.",
-          "Image": "Tangan merajut"
-        },
-        {
-          "Title": "Perajin Desa",
-          "Description": "Kami bekerja langsung dengan perajin desa dan memberi upah yang adil.",
-          "Image": "Perajin desa"
-        },
-        {
-          "Title": "Bahan Alami",
-          "Description": "Wol dan katun pilihan yang nyaman dipakai sehari-hari.",
-          "Image": "Gulungan benang"
-        }
-      ],
       "faq": [
         {
-          "Title": "Berapa lama waktu pengerjaan?",
-          "Description": "Tergantung kerumitan, umumnya satu hingga tiga minggu."
+          "Title": "Apakah setiap produk dibuat secara handmade?",
+          "Description": "Ya, seluruh karya rajut dan tenun di galeri kami dibuat manual dengan ketelitian tangan perajin lokal di Bandung."
         },
         {
-          "Title": "Bisa pesan warna khusus?",
-          "Description": "Bisa, hubungi kami untuk ketersediaan benang dan warna."
+          "Title": "Bisakah memesan karya rajut kustom?",
+          "Description": "Kami melayani pesanan kustom untuk motif dan ukuran tertentu melalui formulir kontak atau kunjungan ke studio."
         },
         {
-          "Title": "Apakah bisa dikirim ke luar kota?",
-          "Description": "Ya, kami mengirim ke seluruh Indonesia melalui jasa ekspedisi."
+          "Title": "Bagaimana cara merawat kain rajutan tangan?",
+          "Description": "Gunakan air dingin dan detergen lembut, cuci dengan tangan tanpa memeras kuat, lalu keringkan di bidang datar."
         }
       ],
       "cta": {
-        "Title": "Ingin Memesan atau Berdiskusi?",
-        "Description": "Ceritakan kebutuhan Anda, kami bantu carikan rajutan yang tepat.",
-        "CTA Label": "Hubungi Kami",
-        "CTA URL": "/tentang#kontak"
+        "Title": "Ingin Melihat Koleksi Lengkap Kami?",
+        "Description": "Kunjungi katalog galeri kami atau hubungi studio untuk kolaborasi dan pesanan khusus.",
+        "CTA Label": "Lihat Semua Karya",
+        "CTA URL": "/karya"
       }
     }
   },
@@ -478,16 +564,23 @@ const PRESET = {
     "answers": {
       "confirmation": true,
       "web-type": "gallery",
-      "web-name": "uji-g70b-rajutan.com",
-      "web-reason": "Galeri rajutan tangan yang merayakan ketekunan dan kehangatan karya lokal. Setiap helai membawa cerita perajin desa yang layak dikenal lebih luas.",
-      "web-author": "Uji G70",
-      "contact-email": "g70@example.com",
-      "contact-company": "Uji G70 Studio",
-      "address-jalan": "Jl. Rajut No. 7",
-      "address-kota": "Bandung",
-      "address-propinsi": "Jawa Barat"
+      "web-name": "uji-b79-rajutan.com",
+      "web-reason": "Galeri rajutan tangan dari perajin desa Bandung yang menjual karya rajut dan tenun dengan cerita di balik setiap helainya.",
+      "web-author": "Uji B79",
+      "contact-email": "b79@example.com",
+      "contact-company": "Uji B79 Studio",
+      "address-jalan": "Jl. Rajut No. 79",
+      "address-propinsi": 9,
+      "address-propinsiName": "Jawa Barat",
+      "address-kota": 78,
+      "address-kotaName": "Kota Bandung",
+      "address-kecamatan": 1080,
+      "address-kecamatanName": "Coblong",
+      "address-kelurahan": 13974,
+      "address-kelurahanName": "Dago",
+      "address-kodepos": "40135"
     },
-    "generatedAt": "2026-12-10T16:23:36.726Z"
+    "generatedAt": "2026-12-11T16:24:46.356Z"
   }
 };
 
@@ -702,6 +795,7 @@ const assets = {
   modules: {
   "@aio-ui/accordion": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.3/accordion.js"),
   "@aio-ui/animations": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.3/animations.js"),
+  "@aio-ui/article": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.3/article.js"),
   "@aio-ui/base": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.3/base.js"),
   "@aio-ui/core": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.3/core.js"),
   "@aio-ui/form": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.3/form.js"),
@@ -711,6 +805,7 @@ const assets = {
   "@aio-ui/input": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.3/input.js"),
   "@aio-ui/message": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.3/message.js"),
   "@aio-ui/router": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.3/router.js"),
+  "@aio-ui/section": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.3/section.js"),
   "@aio-ui/theme": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.3/theme.js"),
   "@aio-ui/theme-default": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.3/theme-default.js")
   },
@@ -721,9 +816,11 @@ const assets = {
 
 const registry = new ComponentRegistry(assets);
 registry.register("accordion", () => ({ path: "@aio-ui/accordion" }));
+registry.register("article", () => ({ path: "@aio-ui/article" }));
 registry.register("form", (data) => { const payload = data?.content ?? data; return { path: "@aio-ui/form", export: "FormBuilder", config: payload?.config, schema: payload?.schema ?? payload, modules: [{ id: "input", path: "@aio-ui/form", export: "inputFormAdapter" }, { id: "message", path: "@aio-ui/message", export: "messageFormAdapter" }, { id: "validation", path: "@aio-ui/form/validation-adapter", export: "validationFormAdapter" }] }; });
 registry.register("grid", () => ({ path: "@aio-ui/grid" }));
 registry.register("message", () => ({ path: "@aio-ui/message" }));
+registry.register("section", () => ({ path: "@aio-ui/section" }));
 
 const pages = Object.fromEntries(PRESET.pages.map((page) => [page.id, page.content]));
 
@@ -754,23 +851,31 @@ const pageDefinitions = [
     "route": "home",
     "requires": [
       "accordion",
-      "grid"
+      "article",
+      "grid",
+      "section"
     ]
   },
   {
     "route": "karya",
     "requires": [
-      "grid"
+      "article",
+      "grid",
+      "section"
     ]
   },
   {
     "route": "karya-detail",
-    "requires": []
+    "requires": [
+      "article",
+      "section"
+    ]
   },
   {
     "route": "tentang",
     "requires": [
-      "form"
+      "form",
+      "section"
     ]
   }
 ];
