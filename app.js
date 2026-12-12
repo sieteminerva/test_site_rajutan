@@ -15,18 +15,18 @@ const PRESET = {
   "site": {
     "name": "ronarajutan.com",
     "locale": "id",
-    "tagline": "Rajutan tangan dari Margahayu, Bekasi — tas, syal, dan hiasan dinding dari benang katun lokal dan pewarna alami.",
+    "tagline": "Rajutan tangan dari Margahayu, Bekasi — benang katun lokal, pewarna alami, dibuat satu per satu.",
     "seo": {
       "title": "Rona Rajutan Studio",
-      "description": "Tas, syal, dan hiasan dinding rajutan tangan dari benang katun lokal dan pewarna alami. Dirajut satu per satu di Margahayu, Bekasi.",
+      "description": "Tas, syal, dan hiasan dinding rajutan tangan dari benang katun lokal dan pewarna alami. Pesanan 7–14 hari, kelas merajut gratis tiap Sabtu.",
       "keywords": [
         "rajutan tangan",
-        "tas katun organik",
+        "tas rajutan",
         "syal wol merino",
         "macrame",
         "hiasan dinding",
-        "kerajinan Bekasi",
-        "kelas merajut"
+        "Bekasi",
+        "kerajinan lokal"
       ]
     }
   },
@@ -42,20 +42,20 @@ const PRESET = {
                 "content": [
                   {
                     "p.eyebrow": {
-                      "content": "Rajutan tangan · Margahayu, Bekasi"
-                    },
-                    "attrs": {
-                      "animation": "fade-in"
+                      "content": "Rona Rajutan Studio · Margahayu, Bekasi"
                     }
                   },
                   {
                     "h1.title": {
-                      "content": "Setiap simpul dirajut tangan, satu per satu"
+                      "content": "Rajutan tangan yang tumbuh pelan, dipakai lama",
+                      "attrs": {
+                        "animation": "fade-in"
+                      }
                     }
                   },
                   {
                     "p.description": {
-                      "content": "Tas, syal, dan hiasan dinding dari benang katun lokal dan pewarna alami. Dikerjakan Nadia Prameswari di studio kecil Margahayu Raya, Bekasi."
+                      "content": "Setiap tas, syal, dan hiasan dinding dirajut tangan satu per satu memakai benang katun lokal dan pewarna alami. Pesanan dikerjakan dalam 7 sampai 14 hari."
                     }
                   },
                   {
@@ -71,7 +71,7 @@ const PRESET = {
                         },
                         {
                           "a.button.secondary": {
-                            "content": "Pesan Khusus",
+                            "content": "Pesan Sekarang",
                             "attrs": {
                               "href": "/tentang"
                             }
@@ -88,128 +88,93 @@ const PRESET = {
                 "content": [
                   {
                     "h2": {
-                      "content": "Tentang Rona Rajutan"
-                    },
-                    "attrs": {
-                      "animation": "fade-in"
+                      "content": "Dirajut di rumah, dikerjakan dengan tangan"
                     }
                   },
                   {
                     "p": {
-                      "content": "Setiap tas, syal, dan hiasan dinding di Rona Rajutan dirajut tangan satu per satu di Margahayu, Bekasi. Kami memakai benang katun lokal dan pewarna alami, mengerjakan pesanan dalam 7 sampai 14 hari, serta membuka kelas merajut gratis setiap Sabtu pagi."
+                      "content": "Rona Rajutan dimulai dari kebiasaan merajut di sore hari di Margahayu Raya. Kini setiap pesanan dikerjakan langsung oleh Nadia Prameswari dengan jarum dan tali pilihan, bukan mesin."
                     }
                   },
                   {
                     "p": {
-                      "content": "Pesanan khusus disambut — pilih warna, ukuran, dan pola, lalu kami kabari perkiraan waktu pengerjaan."
+                      "content": "Kami memakai benang katun lokal dan pewarna alami dari kulit bawang serta daun indigo, sehingga warna tiap benda sedikit berbeda — dan itu yang membuatnya istimewa."
                     }
                   }
                 ]
               }
             },
             {
-              "section#karya-unggulan": {
+              "section#benefits": {
                 "content": [
                   {
                     "h2": {
-                      "content": "Karya Pilihan"
+                      "content": "Kenapa memilih rajutan tangan"
                     }
                   },
                   {
-                    "div#karya-grid": {
+                    "div#benefit-grid": {
                       "builder": "grid",
                       "content": [
                         {
-                          "article.card": {
+                          "div.benefit": {
                             "content": [
                               {
-                                "img": {
-                                  "attrs": {
-                                    "src": "https://placehold.co/300x300/4f3274/2d8afc?text=Tote%20Sore",
-                                    "alt": "Tote Sore — katun organik"
-                                  }
-                                }
-                              },
-                              {
                                 "h3": {
-                                  "content": "Tote Sore — katun organik"
+                                  "content": "Benang katun lokal"
                                 }
                               },
                               {
                                 "p": {
-                                  "content": "Tas tote rajutan tangan dari benang katun organik, motif anyaman ganda, muat laptop 14 inci dan botol minum."
-                                }
-                              },
-                              {
-                                "a": {
-                                  "content": "Selengkapnya",
-                                  "attrs": {
-                                    "href": "/karya/tote-sore-katun-organik"
-                                  }
+                                  "content": "Bahan yang adem, kuat, dan ramah kulit, dipilih langsung dari pemasok di Jawa."
                                 }
                               }
                             ]
                           }
                         },
                         {
-                          "article.card": {
+                          "div.benefit": {
                             "content": [
                               {
-                                "img": {
-                                  "attrs": {
-                                    "src": "https://placehold.co/300x300/4f3274/f6b2ff?text=Syal%20Pagi",
-                                    "alt": "Syal Pagi — wol merino"
-                                  }
-                                }
-                              },
-                              {
                                 "h3": {
-                                  "content": "Syal Pagi — wol merino"
+                                  "content": "Pewarna alami"
                                 }
                               },
                               {
                                 "p": {
-                                  "content": "Syal lebar dari wol merino halus, diwarnai kulit bawang dan daun indigo, lembut dan tidak gatal di leher."
-                                }
-                              },
-                              {
-                                "a": {
-                                  "content": "Selengkapnya",
-                                  "attrs": {
-                                    "href": "/karya/syal-pagi-wol-merino"
-                                  }
+                                  "content": "Kulit bawang dan daun indigo memberi gradasi lembut yang tidak sama pada tiap benda."
                                 }
                               }
                             ]
                           }
                         },
                         {
-                          "article.card": {
+                          "div.benefit": {
                             "content": [
                               {
-                                "img": {
-                                  "attrs": {
-                                    "src": "https://placehold.co/300x300/4f3274/c9b7ff?text=Macrame%20Tenang",
-                                    "alt": "Macramé Dinding Tenang"
-                                  }
-                                }
-                              },
-                              {
                                 "h3": {
-                                  "content": "Macramé Dinding Tenang"
+                                  "content": "Dikerjakan 7–14 hari"
                                 }
                               },
                               {
                                 "p": {
-                                  "content": "Hiasan dinding macramé 60 x 90 cm dari tali katun, pola gelombang tenang untuk ruang kerja atau kamar."
+                                  "content": "Setiap pesanan dibuat setelah dipesan, tanpa stok massal dan tanpa sisa berlebih."
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "div.benefit": {
+                            "content": [
+                              {
+                                "h3": {
+                                  "content": "Kelas merajut gratis"
                                 }
                               },
                               {
-                                "a": {
-                                  "content": "Selengkapnya",
-                                  "attrs": {
-                                    "href": "/karya/macrame-dinding-tenang"
-                                  }
+                                "p": {
+                                  "content": "Setiap Sabtu pagi kami membuka kelas merajut gratis di studio untuk siapa saja."
                                 }
                               }
                             ]
@@ -222,42 +187,24 @@ const PRESET = {
               }
             },
             {
-              "section#kelas": {
+              "section#cta": {
                 "content": [
                   {
                     "h2": {
-                      "content": "Kelas Merajut Gratis"
+                      "content": "Punya warna atau ukuran sendiri?"
                     }
                   },
                   {
                     "p": {
-                      "content": "Setiap Sabtu pagi kami membuka kelas merajut gratis di studio. Bawa diri sendiri saja — benang dan jarum kami sediakan untuk sesi pertama."
+                      "content": "Ceritakan kebutuhanmu — kami bantu pilih benang, warna alami, dan ukuran yang pas."
                     }
                   },
                   {
-                    "p": {
-                      "content": "Tulis ke halo@ronarajutan.com untuk memesan tempat, karena kursi terbatas."
-                    }
-                  }
-                ]
-              }
-            },
-            {
-              "section#kontak": {
-                "content": [
-                  {
-                    "h2": {
-                      "content": "Hubungi Studio"
-                    }
-                  },
-                  {
-                    "p": {
-                      "content": "Rona Rajutan Studio · Jl. Margahayu Raya No. 12, Margahayu, Bekasi 17113"
-                    }
-                  },
-                  {
-                    "p": {
-                      "content": "Email: halo@ronarajutan.com"
+                    "a.button": {
+                      "content": "Hubungi Studio",
+                      "attrs": {
+                        "href": "/tentang"
+                      }
                     }
                   }
                 ]
@@ -274,125 +221,122 @@ const PRESET = {
         "main#karya": {
           "content": [
             {
-              "h1": {
-                "content": "Karya Rona Rajutan"
-              }
-            },
-            {
-              "p": {
-                "content": "Tiga karya yang sedang tersedia. Setiap benda dirajut tangan dan bisa dipesan dalam warna atau ukuran lain."
-              }
-            },
-            {
-              "div#karya-list": {
-                "builder": "grid",
+              "section#intro": {
                 "content": [
                   {
-                    "article.card": {
-                      "content": [
-                        {
-                          "img": {
-                            "attrs": {
-                              "src": "https://placehold.co/300x300/4f3274/2d8afc?text=Tote%20Sore",
-                              "alt": "Tote Sore — katun organik"
-                            }
-                          }
-                        },
-                        {
-                          "h2": {
-                            "content": "Tote Sore — katun organik"
-                          }
-                        },
-                        {
-                          "p": {
-                            "content": "Tas tote rajutan tangan dari benang katun organik, motif anyaman ganda, muat laptop 14 inci dan botol minum."
-                          }
-                        },
-                        {
-                          "p": {
-                            "content": "Kategori: Tas · 10 Oktober 2026"
-                          }
-                        },
-                        {
-                          "a": {
-                            "content": "Lihat detail",
-                            "attrs": {
-                              "href": "/karya/tote-sore-katun-organik"
-                            }
-                          }
-                        }
-                      ]
+                    "h1": {
+                      "content": "Karya Rajutan"
                     }
                   },
                   {
-                    "article.card": {
-                      "content": [
-                        {
-                          "img": {
-                            "attrs": {
-                              "src": "https://placehold.co/300x300/4f3274/f6b2ff?text=Syal%20Pagi",
-                              "alt": "Syal Pagi — wol merino"
-                            }
-                          }
-                        },
-                        {
-                          "h2": {
-                            "content": "Syal Pagi — wol merino"
-                          }
-                        },
-                        {
-                          "p": {
-                            "content": "Syal lebar dari wol merino halus, diwarnai kulit bawang dan daun indigo, lembut dan tidak gatal di leher."
-                          }
-                        },
-                        {
-                          "p": {
-                            "content": "Kategori: Syal · 2 November 2026"
-                          }
-                        },
-                        {
-                          "a": {
-                            "content": "Lihat detail",
-                            "attrs": {
-                              "href": "/karya/syal-pagi-wol-merino"
-                            }
-                          }
-                        }
-                      ]
+                    "p": {
+                      "content": "Tas, syal, dan hiasan dinding yang sedang dan pernah dikerjakan di studio. Setiap benda dibuat satu per satu, jadi jumlahnya terbatas."
                     }
-                  },
+                  }
+                ]
+              }
+            },
+            {
+              "section#gallery": {
+                "content": [
                   {
-                    "article.card": {
+                    "div#karya-grid": {
+                      "builder": "grid",
                       "content": [
                         {
-                          "img": {
-                            "attrs": {
-                              "src": "https://placehold.co/300x300/4f3274/c9b7ff?text=Macrame%20Tenang",
-                              "alt": "Macramé Dinding Tenang"
-                            }
+                          "article.karya": {
+                            "content": [
+                              {
+                                "img": {
+                                  "attrs": {
+                                    "src": "https://placehold.co/300x300/4f3274/2d8afc?text=Tote%20Sore",
+                                    "alt": "Tote Sore — katun organik"
+                                  }
+                                }
+                              },
+                              {
+                                "h2": {
+                                  "content": "Tote Sore — katun organik"
+                                }
+                              },
+                              {
+                                "p": {
+                                  "content": "Tas tote rajutan tangan dari benang katun organik, motif anyaman ganda, muat laptop 14 inci dan botol minum."
+                                }
+                              },
+                              {
+                                "a": {
+                                  "content": "Lihat detail",
+                                  "attrs": {
+                                    "href": "/karya/tote-sore-katun-organik"
+                                  }
+                                }
+                              }
+                            ]
                           }
                         },
                         {
-                          "h2": {
-                            "content": "Macramé Dinding Tenang"
+                          "article.karya": {
+                            "content": [
+                              {
+                                "img": {
+                                  "attrs": {
+                                    "src": "https://placehold.co/300x300/4f3274/f6b2ff?text=Syal%20Pagi",
+                                    "alt": "Syal Pagi — wol merino"
+                                  }
+                                }
+                              },
+                              {
+                                "h2": {
+                                  "content": "Syal Pagi — wol merino"
+                                }
+                              },
+                              {
+                                "p": {
+                                  "content": "Syal lebar dari wol merino halus, diwarnai kulit bawang dan daun indigo, lembut dan tidak gatal di leher."
+                                }
+                              },
+                              {
+                                "a": {
+                                  "content": "Lihat detail",
+                                  "attrs": {
+                                    "href": "/karya/syal-pagi-wol-merino"
+                                  }
+                                }
+                              }
+                            ]
                           }
                         },
                         {
-                          "p": {
-                            "content": "Hiasan dinding macramé 60 x 90 cm dari tali katun, pola gelombang tenang untuk ruang kerja atau kamar."
-                          }
-                        },
-                        {
-                          "p": {
-                            "content": "Kategori: Dekorasi · 28 November 2026"
-                          }
-                        },
-                        {
-                          "a": {
-                            "content": "Lihat detail",
-                            "attrs": {
-                              "href": "/karya/macrame-dinding-tenang"
-                            }
+                          "article.karya": {
+                            "content": [
+                              {
+                                "img": {
+                                  "attrs": {
+                                    "src": "https://placehold.co/300x300/4f3274/c9b7ff?text=Macrame%20Tenang",
+                                    "alt": "Macramé Dinding Tenang"
+                                  }
+                                }
+                              },
+                              {
+                                "h2": {
+                                  "content": "Macramé Dinding Tenang"
+                                }
+                              },
+                              {
+                                "p": {
+                                  "content": "Hiasan dinding macramé 60 x 90 cm dari tali katun, pola gelombang tenang untuk ruang kerja atau kamar."
+                                }
+                              },
+                              {
+                                "a": {
+                                  "content": "Lihat detail",
+                                  "attrs": {
+                                    "href": "/karya/macrame-dinding-tenang"
+                                  }
+                                }
+                              }
+                            ]
                           }
                         }
                       ]
@@ -412,16 +356,16 @@ const PRESET = {
         "main#karya-detail": {
           "content": [
             {
-              "article": {
+              "article#detail": {
                 "content": [
                   {
-                    "h1": {
-                      "content": "Tote Sore — katun organik"
+                    "p.eyebrow": {
+                      "content": "Karya Rajutan Tangan"
                     }
                   },
                   {
-                    "p.meta": {
-                      "content": "Kategori: Tas · 10 Oktober 2026 · oleh Nadia Prameswari"
+                    "h1": {
+                      "content": "Tote Sore — katun organik"
                     }
                   },
                   {
@@ -444,7 +388,15 @@ const PRESET = {
                   },
                   {
                     "p": {
-                      "content": "Pesan lewat halo@ronarajutan.com — sebutkan warna dan ukuran yang diinginkan. Pengerjaan 7 sampai 14 hari."
+                      "content": "Kategori: Tas · Dirajut oleh Nadia Prameswari"
+                    }
+                  },
+                  {
+                    "a.button": {
+                      "content": "Tanya atau Pesan",
+                      "attrs": {
+                        "href": "/tentang"
+                      }
                     }
                   }
                 ]
@@ -461,70 +413,121 @@ const PRESET = {
         "main#tentang": {
           "content": [
             {
-              "h1": {
-                "content": "Tentang Rona Rajutan"
-              }
-            },
-            {
-              "p": {
-                "content": "Setiap tas, syal, dan hiasan dinding di Rona Rajutan dirajut tangan satu per satu di Margahayu, Bekasi. Kami memakai benang katun lokal dan pewarna alami, mengerjakan pesanan dalam 7 sampai 14 hari, serta membuka kelas merajut gratis setiap Sabtu pagi."
-              }
-            },
-            {
-              "h2": {
-                "content": "Cara Pesan"
-              }
-            },
-            {
-              "p": {
-                "content": "Kirim email ke halo@ronarajutan.com dengan jenis karya, warna, dan ukuran yang diinginkan. Kami balas dengan perkiraan waktu pengerjaan dan cara pembayaran."
-              }
-            },
-            {
-              "h2": {
-                "content": "Studio"
-              }
-            },
-            {
-              "p": {
-                "content": "Rona Rajutan Studio · Jl. Margahayu Raya No. 12, Margahayu, Bekasi 17113"
-              }
-            },
-            {
-              "div#kontak-form": {
-                "builder": "form",
-                "content": {
-                  "config": {
-                    "id": "kontak",
-                    "multistep": false
+              "section#story": {
+                "content": [
+                  {
+                    "h1": {
+                      "content": "Tentang Rona Rajutan"
+                    }
                   },
-                  "schema": [
-                    {
-                      "id": "pesan",
-                      "title": "Kirim Pesan",
-                      "group": [
+                  {
+                    "p": {
+                      "content": "Setiap tas, syal, dan hiasan dinding di Rona Rajutan dirajut tangan satu per satu di Margahayu, Bekasi. Kami memakai benang katun lokal dan pewarna alami, mengerjakan pesanan dalam 7 sampai 14 hari, serta membuka kelas merajut gratis setiap Sabtu pagi."
+                    }
+                  },
+                  {
+                    "p": {
+                      "content": "Studio ini dijalankan oleh Nadia Prameswari, yang masih merajut setiap pesanan dengan tangan."
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "section#contact": {
+                "content": [
+                  {
+                    "h2": {
+                      "content": "Hubungi Studio"
+                    }
+                  },
+                  {
+                    "p": {
+                      "content": "Kirim pesan untuk pesanan khusus, pertanyaan bahan, atau pendaftaran kelas merajut Sabtu."
+                    }
+                  },
+                  {
+                    "ul.contact-list": {
+                      "content": [
                         {
-                          "type": "text",
-                          "id": "nama",
-                          "label": "Nama",
-                          "placeholder": "Nama lengkap"
+                          "li": {
+                            "content": "Email: halo@ronarajutan.com"
+                          }
                         },
                         {
-                          "type": "email",
-                          "id": "email",
-                          "label": "Email",
-                          "placeholder": "nama@contoh.com"
+                          "li": {
+                            "content": "Alamat: Jl. Margahayu Raya No. 12, Margahayu, Bekasi 17113"
+                          }
                         },
                         {
-                          "type": "textarea",
-                          "id": "pesan",
-                          "label": "Pesan",
-                          "placeholder": "Ceritakan pesanan atau pertanyaanmu"
+                          "li": {
+                            "content": "Kelas merajut gratis: setiap Sabtu pagi"
+                          }
                         }
                       ]
                     }
-                  ]
-                }
+                  },
+                  {
+                    "div#contact-form": {
+                      "builder": "form",
+                      "content": {
+                        "config": {
+                          "id": "contact",
+                          "multistep": false
+                        },
+                        "schema": [
+                          {
+                            "id": "person",
+                            "title": "Data Diri",
+                            "group": [
+                              {
+                                "type": "text",
+                                "id": "name",
+                                "label": "Nama",
+                                "placeholder": "Nama lengkap"
+                              },
+                              {
+                                "type": "email",
+                                "id": "email",
+                                "label": "Email",
+                                "placeholder": "nama@email.com"
+                              },
+                              {
+                                "type": "tel",
+                                "id": "phone",
+                                "label": "Nomor WhatsApp",
+                                "placeholder": "08xx xxxx xxxx"
+                              }
+                            ]
+                          },
+                          {
+                            "id": "pesan",
+                            "title": "Pesan",
+                            "group": [
+                              {
+                                "type": "select",
+                                "id": "topik",
+                                "label": "Topik",
+                                "options": [
+                                  "Pesanan khusus",
+                                  "Pertanyaan bahan",
+                                  "Kelas merajut",
+                                  "Lainnya"
+                                ]
+                              },
+                              {
+                                "type": "textarea",
+                                "id": "message",
+                                "label": "Pesan",
+                                "placeholder": "Ceritakan kebutuhanmu"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    }
+                  }
+                ]
               }
             }
           ]
@@ -621,52 +624,57 @@ const PRESET = {
     },
     "content": {
       "hero": {
-        "Eyebrow": "Rajutan tangan · Margahayu, Bekasi",
-        "Title": "Setiap simpul dirajut tangan, satu per satu",
-        "Description": "Tas, syal, dan hiasan dinding dari benang katun lokal dan pewarna alami, dikerjakan Nadia Prameswari di studio kecil Margahayu Raya.",
+        "Eyebrow": "Rona Rajutan Studio · Margahayu, Bekasi",
+        "Title": "Rajutan tangan yang tumbuh pelan, dipakai lama",
+        "Description": "Setiap tas, syal, dan hiasan dinding dirajut tangan satu per satu memakai benang katun lokal dan pewarna alami. Pesanan dikerjakan dalam 7 sampai 14 hari.",
         "Image": "https://placehold.co/600x600/4f3274/2d8afc?text=Rona%20Rajutan",
         "CTA Label": "Lihat Karya",
         "CTA URL": "/karya"
       },
       "about": {
-        "Title": "Tentang Rona Rajutan",
-        "Description": "Kami memakai benang katun lokal dan pewarna alami, mengerjakan pesanan dalam 7 sampai 14 hari, serta membuka kelas merajut gratis setiap Sabtu pagi.",
-        "Image": "https://placehold.co/600x600/4f3274/c9b7ff?text=Studio"
+        "Title": "Dirajut di rumah, dikerjakan dengan tangan",
+        "Description": "Rona Rajutan dimulai dari kebiasaan merajut di sore hari di Margahayu Raya. Kini setiap pesanan dikerjakan langsung oleh Nadia Prameswari dengan jarum dan tali pilihan, bukan mesin.",
+        "Image": "https://placehold.co/600x600/4f3274/c9b7ff?text=Studio%20Rajut"
       },
       "benefits": [
         {
           "Title": "Benang katun lokal",
-          "Description": "Bahan pilihan dari pemasok lokal, lembut dan tahan lama.",
-          "Image": "https://placehold.co/300x300/4f3274/2d8afc?text=Katun"
+          "Description": "Bahan yang adem, kuat, dan ramah kulit, dipilih langsung dari pemasok di Jawa."
         },
         {
           "Title": "Pewarna alami",
-          "Description": "Warna dari kulit bawang dan daun indigo, gradasi unik tiap karya.",
-          "Image": "https://placehold.co/300x300/4f3274/f6b2ff?text=Pewarna"
+          "Description": "Kulit bawang dan daun indigo memberi gradasi lembut yang tidak sama pada tiap benda."
         },
         {
-          "Title": "Dirajut tangan",
-          "Description": "Setiap benda dikerjakan satu per satu, bukan produksi mesin.",
-          "Image": "https://placehold.co/300x300/4f3274/c9b7ff?text=Rajut"
+          "Title": "Dikerjakan 7–14 hari",
+          "Description": "Setiap pesanan dibuat setelah dipesan, tanpa stok massal dan tanpa sisa berlebih."
+        },
+        {
+          "Title": "Kelas merajut gratis",
+          "Description": "Setiap Sabtu pagi kami membuka kelas merajut gratis di studio untuk siapa saja."
         }
       ],
       "faq": [
         {
           "Title": "Berapa lama pesanan dibuat?",
-          "Description": "Pengerjaan 7 sampai 14 hari tergantung tingkat kerumitan dan antrean pesanan."
+          "Description": "Pesanan dikerjakan 7 sampai 14 hari kerja setelah warna dan ukuran disepakati."
         },
         {
-          "Title": "Bisa pesan warna lain?",
-          "Description": "Bisa. Sebutkan warna dan ukuran yang diinginkan lewat email, kami kabari ketersediaan benang."
+          "Title": "Bisa memilih warna sendiri?",
+          "Description": "Bisa. Kami menawarkan pewarna alami dari kulit bawang dan daun indigo, dengan hasil gradasi yang khas."
         },
         {
-          "Title": "Apakah kelas merajut benar-benar gratis?",
-          "Description": "Ya, kelas Sabtu pagi gratis. Benang dan jarum untuk sesi pertama kami sediakan, kursi terbatas."
+          "Title": "Apakah ada kelas merajut?",
+          "Description": "Ada, gratis setiap Sabtu pagi di studio Margahayu Raya. Cukup kirim pesan untuk mendaftar."
+        },
+        {
+          "Title": "Bagaimana cara memesan?",
+          "Description": "Kirim pesan lewat formulir kontak atau email halo@ronarajutan.com, lalu kami balas dengan pilihan bahan dan estimasi."
         }
       ],
       "cta": {
-        "Title": "Punya warna atau ukuran khusus?",
-        "Description": "Kirim pesan ke halo@ronarajutan.com dan kami bantu wujudkan rajutan sesuai keinginanmu.",
+        "Title": "Punya warna atau ukuran sendiri?",
+        "Description": "Ceritakan kebutuhanmu — kami bantu pilih benang, warna alami, dan ukuran yang pas.",
         "CTA Label": "Hubungi Studio",
         "CTA URL": "/tentang"
       }
@@ -729,7 +737,7 @@ const PRESET = {
         }
       ]
     },
-    "generatedAt": "2026-12-12T18:53:31.164Z"
+    "generatedAt": "2026-12-12T21:01:24.877Z"
   }
 };
 
@@ -950,6 +958,7 @@ const assets = {
   "@aio-ui/form/validation-adapter": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.3/form/validation-adapter.js"),
   "@aio-ui/grid": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.3/grid.js"),
   "@aio-ui/input": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.3/input.js"),
+  "@aio-ui/input/dropdown": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.3/input/dropdown.js"),
   "@aio-ui/message": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.3/message.js"),
   "@aio-ui/router": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.3/router.js"),
   "@aio-ui/theme": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.3/theme.js"),
@@ -962,7 +971,7 @@ const assets = {
 
 const registry = new ComponentRegistry(assets);
 registry.register("accordion", () => ({ path: "@aio-ui/accordion" }));
-registry.register("form", (data) => { const payload = data?.content ?? data; return { path: "@aio-ui/form", export: "FormBuilder", config: payload?.config, schema: payload?.schema ?? payload, modules: [{ id: "input", path: "@aio-ui/form", export: "inputFormAdapter" }, { id: "message", path: "@aio-ui/message", export: "messageFormAdapter" }, { id: "validation", path: "@aio-ui/form/validation-adapter", export: "validationFormAdapter" }] }; });
+registry.register("form", (data) => { const payload = data?.content ?? data; return { path: "@aio-ui/form", export: "FormBuilder", config: payload?.config, schema: payload?.schema ?? payload, modules: [{ id: "dropdown", path: "@aio-ui/input/dropdown", export: "dropdownInputModule" }, { id: "input", path: "@aio-ui/form", export: "inputFormAdapter" }, { id: "message", path: "@aio-ui/message", export: "messageFormAdapter" }, { id: "validation", path: "@aio-ui/form/validation-adapter", export: "validationFormAdapter" }] }; });
 registry.register("grid", () => ({ path: "@aio-ui/grid" }));
 registry.register("message", () => ({ path: "@aio-ui/message" }));
 
