@@ -1,11 +1,10 @@
 import { ComponentRegistry, DOMRenderer, AioApp } from "@aio-ui/core";
 import { HashRouter } from "@aio-ui/router";
-import { HttpService } from "@aio-ui/http-service";
 import { AnimationsService } from "@aio-ui/animations";
 
 /** Generated from preset.json — edit the preset, not this file. */
 const PRESET = {
-  "id": "uji-b79-rajutan-com",
+  "id": "ronarajutan-com",
   "presetSchema": 1,
   "engine": {
     "range": "^0.3.3",
@@ -14,18 +13,19 @@ const PRESET = {
   "model": "gallery",
   "theme": "default",
   "site": {
-    "name": "uji-b79-rajutan.com",
+    "name": "ronarajutan.com",
     "locale": "id",
-    "tagline": "Karya rajut dan tenun tangan berjiwa dari perajin Coblong Bandung.",
+    "tagline": "Karya rajutan tangan satu per satu dengan benang katun lokal dan pewarna alami.",
     "seo": {
-      "title": "Uji B79 Studio - Galeri Rajutan Tangan Bandung",
-      "description": "Galeri rajutan dan tenun tangan dari perajin Dago, Coblong, Kota Bandung dengan cerita hangat di balik setiap helai benang.",
+      "title": "Rona Rajutan Studio — Rajutan Tangan Autentik Bekasi",
+      "description": "Tas, syal, dan macramé rajutan tangan autentik dari Margahayu, Bekasi. Menggunakan katun lokal dan pewarna alami, serta membuka kelas sabtu pagi.",
       "keywords": [
-        "galeri rajut",
-        "tenun tangan",
-        "kerajinan bandung",
-        "rajutan coblong",
-        "handmade knit"
+        "rajutan tangan",
+        "rona rajutan",
+        "macrame bekasi",
+        "tas rajut katun",
+        "syal wol merino",
+        "studio rajut bekasi"
       ]
     }
   },
@@ -34,22 +34,17 @@ const PRESET = {
       "id": "home",
       "route": "/",
       "content": {
-        "main#home-page": {
+        "main#beranda": {
           "content": [
             {
-              "div#hero-banner": {
+              "div#intro-highlight": {
                 "builder": "section",
                 "content": {
-                  "div.hero-inner": {
+                  "div#intro-wrapper": {
                     "content": [
                       {
-                        "p.eyebrow": {
-                          "content": "Karya Autentik Dari Hati"
-                        }
-                      },
-                      {
-                        "h1.title": {
-                          "content": "Setiap Helai Benang Menyimpan Kisah",
+                        "h1.headline": {
+                          "content": "Rona Rajutan Studio",
                           "attrs": {
                             "animation": "fade-in"
                           }
@@ -57,15 +52,7 @@ const PRESET = {
                       },
                       {
                         "p.lead": {
-                          "content": "Karya rajut dan tenun tangan dari Coblong, Bandung dengan sentuhan kehangatan tradisi."
-                        }
-                      },
-                      {
-                        "a.btn-primary": {
-                          "content": "Lihat Galeri",
-                          "attrs": {
-                            "href": "/karya"
-                          }
+                          "content": "Rajutan tangan satu per satu dari Margahayu, Bekasi. Benang katun lokal, wol merino pilihan, dan pewarna alami."
                         }
                       }
                     ]
@@ -75,59 +62,72 @@ const PRESET = {
             },
             {
               "div#featured-works": {
-                "builder": "section",
-                "content": {
-                  "div.container": {
-                    "content": [
-                      {
-                        "h2.section-title": {
-                          "content": "Karya Unggulan"
-                        }
-                      },
-                      {
-                        "div#featured-grid": {
-                          "builder": "grid",
+                "builder": "grid",
+                "content": [
+                  {
+                    "div#card-tote": {
+                      "builder": "product-card",
+                      "content": {
+                        "div#card-tote-body": {
                           "content": [
                             {
-                              "div.card-preview-1": {
-                                "builder": "article",
-                                "content": [
-                                  {
-                                    "h3.item-title": {
-                                      "content": "Syal Tenun Dago"
-                                    }
-                                  },
-                                  {
-                                    "p.item-desc": {
-                                      "content": "Rajutan serat wol alami bertekstur lembut dengan palet warna tanah."
-                                    }
-                                  }
-                                ]
+                              "h3": {
+                                "content": "Tote Sore — katun organik"
                               }
                             },
                             {
-                              "div.card-preview-2": {
-                                "builder": "article",
-                                "content": [
-                                  {
-                                    "h3.item-title": {
-                                      "content": "Selimut Rajut Kabut Coblong"
-                                    }
-                                  },
-                                  {
-                                    "p.item-desc": {
-                                      "content": "Tenunan tangan yang hangat, terinspirasi sejuknya udara pagi Bandung."
-                                    }
-                                  }
-                                ]
+                              "p": {
+                                "content": "Tas tote rajutan tangan motif anyaman ganda, muat laptop 14 inci dengan lapisan kanvas tebal."
                               }
                             }
                           ]
                         }
                       }
-                    ]
+                    }
+                  },
+                  {
+                    "div#card-syal": {
+                      "builder": "product-card",
+                      "content": {
+                        "div#card-syal-body": {
+                          "content": [
+                            {
+                              "h3": {
+                                "content": "Syal Pagi — wol merino"
+                              }
+                            },
+                            {
+                              "p": {
+                                "content": "Syal lebar lembut dari wol merino dipilin dobel dengan pewarnaan alami kulit bawang dan indigo."
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "div#card-macrame": {
+                      "builder": "product-card",
+                      "content": {
+                        "div#card-macrame-body": {
+                          "content": [
+                            {
+                              "h3": {
+                                "content": "Macramé Dinding Tenang"
+                              }
+                            },
+                            {
+                              "p": {
+                                "content": "Hiasan dinding 60 x 90 cm bertekstur simpul estetik pada gantungan dowel kayu jati."
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    }
                   }
-                }
+                ]
               }
             }
           ]
@@ -138,106 +138,133 @@ const PRESET = {
       "id": "karya",
       "route": "/karya",
       "content": {
-        "main#karya-page": {
+        "main#galeri-karya": {
+          "content": [
+            {
+              "header#galeri-header": {
+                "content": [
+                  {
+                    "h1.title": {
+                      "content": "Katalog Karya Rajut",
+                      "attrs": {
+                        "animation": "typewriter"
+                      }
+                    }
+                  },
+                  {
+                    "p.subtitle": {
+                      "content": "Jelajahi setiap karya rajut buatan tangan yang kami ciptakan dengan dedikasi dan ketenangan."
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "div#galeri-list": {
+                "builder": "grid",
+                "content": [
+                  {
+                    "div#item-tote-detail": {
+                      "builder": "product-card",
+                      "content": {
+                        "div#item-tote-wrap": {
+                          "content": [
+                            {
+                              "h2": {
+                                "content": "Tote Sore — katun organik"
+                              }
+                            },
+                            {
+                              "p": {
+                                "content": "Kategori: Tas | Dikerjakan selama 3 hari dengan jarum 4 mm, kantong kain pelindung disertakan."
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "div#item-syal-detail": {
+                      "builder": "product-card",
+                      "content": {
+                        "div#item-syal-wrap": {
+                          "content": [
+                            {
+                              "h2": {
+                                "content": "Syal Pagi — wol merino"
+                              }
+                            },
+                            {
+                              "p": {
+                                "content": "Kategori: Syal | Gradasi alami daun indigo dan kulit bawang, tidak gatal serta ringan di leher."
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "div#item-macrame-detail": {
+                      "builder": "product-card",
+                      "content": {
+                        "div#item-macrame-wrap": {
+                          "content": [
+                            {
+                              "h2": {
+                                "content": "Macramé Dinding Tenang"
+                              }
+                            },
+                            {
+                              "p": {
+                                "content": "Kategori: Dekorasi | Pola gelombang simpul gordin menenangkan, cocok untuk ruang kerja atau kamar tidur."
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "karya-detail",
+      "route": "/karya/:slug",
+      "content": {
+        "main#detail-karya": {
           "content": {
-            "div#karya-list": {
-              "builder": "section",
+            "div#detail-card": {
+              "builder": "product-detail",
               "content": {
-                "div.container": {
+                "div#detail-info": {
                   "content": [
                     {
-                      "h1.page-title": {
-                        "content": "Galeri Karya Rajut & Tenun",
+                      "h1#judul-karya": {
+                        "content": "Karya Rajutan Tangan",
                         "attrs": {
                           "animation": "fade-in"
                         }
                       }
                     },
                     {
-                      "p.subhead": {
-                        "content": "Setiap karya dibuat manual oleh tangan terampil perajin lokal di Coblong, Bandung."
+                      "p#deskripsi-pengerjaan": {
+                        "content": "Setiap item diproduksi dengan prinsip pesanan lambat (slow craft) berdurasi 7 hingga 14 hari untuk menjaga mutu setiap simpul benang."
                       }
                     },
                     {
-                      "div#grid-karya": {
-                        "builder": "grid",
-                        "content": [
-                          {
-                            "div.item-karya-1": {
-                              "builder": "article",
-                              "content": [
-                                {
-                                  "h2.title": {
-                                    "content": "Syal Tenun Dago"
-                                  }
-                                },
-                                {
-                                  "p.desc": {
-                                    "content": "Ditenun dengan serat kapas alami bernuansa abu kabut khas pegunungan."
-                                  }
-                                },
-                                {
-                                  "a.link": {
-                                    "content": "Lihat Cerita & Detail",
-                                    "attrs": {
-                                      "href": "/karya/syal-tenun-dago"
-                                    }
-                                  }
-                                }
-                              ]
-                            }
-                          },
-                          {
-                            "div.item-karya-2": {
-                              "builder": "article",
-                              "content": [
-                                {
-                                  "h2.title": {
-                                    "content": "Selimut Rajut Coblong"
-                                  }
-                                },
-                                {
-                                  "p.desc": {
-                                    "content": "Pola rajutan tradisional bertekstur tebal menghadirkan kenyamanan istimewa."
-                                  }
-                                },
-                                {
-                                  "a.link": {
-                                    "content": "Lihat Cerita & Detail",
-                                    "attrs": {
-                                      "href": "/karya/selimut-rajut-coblong"
-                                    }
-                                  }
-                                }
-                              ]
-                            }
-                          },
-                          {
-                            "div.item-karya-3": {
-                              "builder": "article",
-                              "content": [
-                                {
-                                  "h2.title": {
-                                    "content": "Taplak Meja Etnik Bandung"
-                                  }
-                                },
-                                {
-                                  "p.desc": {
-                                    "content": "Perpaduan aksen tenun geometris dengan warna pewarna alam ramah lingkungan."
-                                  }
-                                },
-                                {
-                                  "a.link": {
-                                    "content": "Lihat Cerita & Detail",
-                                    "attrs": {
-                                      "href": "/karya/taplak-meja-etnik-bandung"
-                                    }
-                                  }
-                                }
-                              ]
-                            }
+                      "div#pesan-studio": {
+                        "builder": "message",
+                        "content": {
+                          "p": {
+                            "content": "Tertarik memesan model ini dengan warna atau dimensi tertentu? Kunjungi studio kami di Margahayu atau kirim pesan formulir pada laman Tentang Kami."
                           }
-                        ]
+                        }
                       }
                     }
                   ]
@@ -249,208 +276,79 @@ const PRESET = {
       }
     },
     {
-      "id": "karya-detail",
-      "route": "/karya/:slug",
-      "content": {
-        "main#karya-detail-page": {
-          "content": {
-            "div#detail-container": {
-              "builder": "article",
-              "content": [
-                {
-                  "h1.detail-title": {
-                    "content": "Kisah di Balik Karya",
-                    "attrs": {
-                      "animation": "fade-in"
-                    }
-                  }
-                },
-                {
-                  "p.detail-intro": {
-                    "content": "Setiap helai rajutan melewati proses pemintalan dan perajutan manual selama puluhan jam oleh ibu-ibu perajin Coblong."
-                  }
-                },
-                {
-                  "div#detail-spec": {
-                    "builder": "section",
-                    "content": [
-                      {
-                        "h2.spec-heading": {
-                          "content": "Karakteristik & Material"
-                        }
-                      },
-                      {
-                        "p.material": {
-                          "content": "Material: Serat benang katun bambu dan wol lokal pilihan dengan pewarna alami."
-                        }
-                      },
-                      {
-                        "p.origin": {
-                          "content": "Asal: Studio Uji B79, Coblong, Kota Bandung, Jawa Barat."
-                        }
-                      },
-                      {
-                        "a.back-btn": {
-                          "content": "← Kembali ke Koleksi",
-                          "attrs": {
-                            "href": "/karya"
-                          }
-                        }
-                      }
-                    ]
-                  }
-                }
-              ]
-            }
-          }
-        }
-      }
-    },
-    {
       "id": "tentang",
       "route": "/tentang",
       "content": {
-        "main#about-contact-page": {
+        "main#tentang-studio": {
           "content": [
             {
-              "div#about-us": {
-                "builder": "section",
-                "content": {
-                  "div.about-wrapper": {
-                    "content": [
-                      {
-                        "h1.about-title": {
-                          "content": "Tentang Uji B79 Studio",
-                          "attrs": {
-                            "animation": "fade-in"
-                          }
-                        }
-                      },
-                      {
-                        "p.story-p1": {
-                          "content": "Uji B79 Studio didirikan oleh Uji B79 sebagai wadah kreasi rajutan tangan perajin desa di Bandung. Kami percaya setiap rajutan dan tenunan membawa kehangatan, ketenangan, serta cerita bermakna."
-                        }
-                      },
-                      {
-                        "p.address-info": {
-                          "content": "Studio kami berlokasi di Jl. Rajut No. 79, Kelurahan Dago, Kecamatan Coblong, Kota Bandung, Jawa Barat (40135)."
-                        }
+              "div#profil-pembuat": {
+                "content": [
+                  {
+                    "h1": {
+                      "content": "Tentang Rona Rajutan Studio",
+                      "attrs": {
+                        "animation": "fade-in"
                       }
-                    ]
+                    }
+                  },
+                  {
+                    "p": {
+                      "content": "Berawal dari kegemaran Nadia Prameswari merajut di Margahayu, Rona Rajutan hadir sebagai perlawanan terhadap produk pabrikan cepat saji. Kami meyakini bahwa rajutan tangan membawa kehangatan, waktu, dan kepedulian dari sang pembuat ke tangan pemilik barunya."
+                    }
+                  },
+                  {
+                    "p": {
+                      "content": "Alamat Studio: Jl. Margahayu Raya No. 12, Kel. Margahayu, Kec. Bekasi Timur, Kota Bekasi, Jawa Barat 16830."
+                    }
+                  },
+                  {
+                    "p": {
+                      "content": "Email: halo@ronarajutan.com | Kelas Rajut Gratis: Setiap Sabtu pagi pukul 09.00 - 11.30 WIB."
+                    }
                   }
-                }
+                ]
               }
             },
             {
-              "div#contact-section": {
-                "builder": "section",
+              "div#kontak-form-wrapper": {
+                "builder": "form",
                 "content": {
-                  "div.contact-container": {
-                    "content": [
-                      {
-                        "h2.contact-heading": {
-                          "content": "Hubungi Kami"
+                  "config": {
+                    "id": "kontak-studio",
+                    "multistep": false
+                  },
+                  "schema": [
+                    {
+                      "id": "pesan-pengunjung",
+                      "title": "Hubungi Studio",
+                      "group": [
+                        {
+                          "type": "text",
+                          "id": "name",
+                          "label": "Nama Lengkap",
+                          "placeholder": "Tuliskan nama Anda"
+                        },
+                        {
+                          "type": "email",
+                          "id": "email",
+                          "label": "Alamat Email",
+                          "placeholder": "nama@domain.com"
+                        },
+                        {
+                          "type": "textarea",
+                          "id": "message",
+                          "label": "Pesan atau Pertanyaan",
+                          "placeholder": "Tanyakan seputar pesanan kustom atau pendaftaran kelas Sabtu pagi..."
                         }
-                      },
-                      {
-                        "p.contact-desc": {
-                          "content": "Tertarik dengan karya kami atau ingin berkolaborasi? Kirimkan pesan melalui formulir di bawah ini."
-                        }
-                      },
-                      {
-                        "div#contact-form": {
-                          "builder": "form",
-                          "content": {
-                            "config": {
-                              "id": "contact-b79",
-                              "multistep": false
-                            },
-                            "schema": [
-                              {
-                                "id": "pengirim",
-                                "title": "Informasi Pengirim",
-                                "group": [
-                                  {
-                                    "type": "text",
-                                    "id": "name",
-                                    "label": "Nama Lengkap",
-                                    "placeholder": "Tuliskan nama Anda"
-                                  },
-                                  {
-                                    "type": "email",
-                                    "id": "email",
-                                    "label": "Alamat Email",
-                                    "placeholder": "nama@domain.com"
-                                  },
-                                  {
-                                    "type": "textarea",
-                                    "id": "message",
-                                    "label": "Pesan atau Pertanyaan",
-                                    "placeholder": "Tuliskan kebutuhan atau pesan Anda untuk studio kami"
-                                  }
-                                ]
-                              }
-                            ]
-                          }
-                        }
-                      }
-                    ]
-                  }
+                      ]
+                    }
+                  ]
                 }
               }
             }
           ]
         }
-      }
-    }
-  ],
-  "data": [
-    {
-      "id": "site",
-      "sheet": "site",
-      "endpoint": "https://script.google.com/macros/s/AKfycbyd-VMN3dthTZstk8CrQNJkJUuQKgroV51974v2lJFrurqxLzPOPzTzhkwytHlsvwA/exec",
-      "params": {
-        "apiKey": "CMSe9qo8nejzkj0v6xx"
-      }
-    },
-    {
-      "id": "content",
-      "sheet": "content",
-      "endpoint": "https://script.google.com/macros/s/AKfycbyd-VMN3dthTZstk8CrQNJkJUuQKgroV51974v2lJFrurqxLzPOPzTzhkwytHlsvwA/exec",
-      "params": {
-        "apiKey": "CMSe9qo8nejzkj0v6xx"
-      }
-    },
-    {
-      "id": "homepage_hero",
-      "sheet": "homepage_hero",
-      "endpoint": "https://script.google.com/macros/s/AKfycbyd-VMN3dthTZstk8CrQNJkJUuQKgroV51974v2lJFrurqxLzPOPzTzhkwytHlsvwA/exec",
-      "params": {
-        "apiKey": "CMSe9qo8nejzkj0v6xx"
-      }
-    },
-    {
-      "id": "homepage_about",
-      "sheet": "homepage_about",
-      "endpoint": "https://script.google.com/macros/s/AKfycbyd-VMN3dthTZstk8CrQNJkJUuQKgroV51974v2lJFrurqxLzPOPzTzhkwytHlsvwA/exec",
-      "params": {
-        "apiKey": "CMSe9qo8nejzkj0v6xx"
-      }
-    },
-    {
-      "id": "homepage_faq",
-      "sheet": "homepage_faq",
-      "endpoint": "https://script.google.com/macros/s/AKfycbyd-VMN3dthTZstk8CrQNJkJUuQKgroV51974v2lJFrurqxLzPOPzTzhkwytHlsvwA/exec",
-      "params": {
-        "apiKey": "CMSe9qo8nejzkj0v6xx"
-      }
-    },
-    {
-      "id": "homepage_cta",
-      "sheet": "homepage_cta",
-      "endpoint": "https://script.google.com/macros/s/AKfycbyd-VMN3dthTZstk8CrQNJkJUuQKgroV51974v2lJFrurqxLzPOPzTzhkwytHlsvwA/exec",
-      "params": {
-        "apiKey": "CMSe9qo8nejzkj0v6xx"
       }
     }
   ],
@@ -483,6 +381,23 @@ const PRESET = {
           "source": {
             "table": "homepage:about",
             "sheetName": "homepage_about"
+          },
+          "slots": {
+            "title": "Title",
+            "description": "Description",
+            "media": "Image"
+          }
+        },
+        {
+          "id": "benefits",
+          "variant": "collection.grid",
+          "source": {
+            "table": "homepage:benefits",
+            "sheetName": "homepage_benefits",
+            "orderBy": "Order",
+            "filter": {
+              "Published": true
+            }
           },
           "slots": {
             "title": "Title",
@@ -526,61 +441,116 @@ const PRESET = {
     },
     "content": {
       "hero": {
-        "Eyebrow": "Karya Autentik Dari Hati",
-        "Title": "Setiap Helai Benang Menyimpan Kisah",
-        "Description": "Galeri rajutan dan tenun tangan karya perajin desa Coblong, Bandung, menghadirkan estetika hangat dan dedikasi pada ketelitian tradisional.",
-        "Image": "https://images.unsplash.com/photo-1584992236310-6edddc08acff?auto=format&fit=crop&w=1000&q=80",
+        "Eyebrow": "Studio Rajut Tangan Margahayu",
+        "Title": "Lahir dari Tangan, Bukan dari Mesin",
+        "Description": "Setiap tas, syal, dan hiasan dinding di Rona Rajutan dirajut tangan satu per satu di Margahayu, Bekasi dengan benang katun lokal serta pewarna alami.",
+        "Image": "https://placehold.co/600x400/4f3274/2d8afc?text=Rona+Rajutan",
         "CTA Label": "Jelajahi Karya",
         "CTA URL": "/karya"
       },
       "about": {
-        "Title": "Dedikasi Perajin Bandung",
-        "Description": "Uji B79 Studio lahir dari kecintaan pada teknik rajut dan tenun manual. Beralamat di Jl. Rajut No. 79 Coblong, kami merajut setiap benang menjadi karya fungsional penuh makna.",
-        "Image": "https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?auto=format&fit=crop&w=1000&q=80"
+        "Title": "Kehangatan di Balik Setiap Simpul",
+        "Description": "Didirikan oleh Nadia Prameswari, Rona Rajutan Studio percaya bahwa rajutan menyimpan cerita. Kami mengerjakan pesanan teliti dalam rentang 7 sampai 14 hari dan membuka kelas gratis setiap Sabtu pagi di studio.",
+        "Image": "https://placehold.co/500x400/4f3274/f6b2ff?text=Studio+Margahayu"
       },
+      "benefits": [
+        {
+          "Title": "100% Buatan Tangan",
+          "Description": "Dibuat manual dengan jarum dan jemari terampil, memastikan tiada dua produk yang persis sama.",
+          "Image": "https://placehold.co/120x120/4f3274/ffffff?text=Rajut+Tangan"
+        },
+        {
+          "Title": "Pewarna & Serat Alami",
+          "Description": "Katun organik dan wol merino dipadukan dengan ekstrak kulit bawang dan daun indigo.",
+          "Image": "https://placehold.co/120x120/4f3274/ffffff?text=Alami"
+        },
+        {
+          "Title": "Kelas Komunitas Sabtu",
+          "Description": "Studio terbuka bebas biaya setiap Sabtu pagi bagi siapa pun yang ingin belajar merajut bersama.",
+          "Image": "https://placehold.co/120x120/4f3274/ffffff?text=Kelas+Sabtu"
+        }
+      ],
       "faq": [
         {
-          "Title": "Apakah setiap produk dibuat secara handmade?",
-          "Description": "Ya, seluruh karya rajut dan tenun di galeri kami dibuat manual dengan ketelitian tangan perajin lokal di Bandung."
+          "Title": "Berapa lama estimasi pengerjaan pesanan kustom?",
+          "Description": "Pengerjaan memakan waktu antara 7 hingga 14 hari kerja tergantung dimensi dan tingkat kerumitan pola."
         },
         {
-          "Title": "Bisakah memesan karya rajut kustom?",
-          "Description": "Kami melayani pesanan kustom untuk motif dan ukuran tertentu melalui formulir kontak atau kunjungan ke studio."
+          "Title": "Bagaimana cara merawat rajutan benang alami?",
+          "Description": "Cukup cuci tangan menggunakan air dingin dan sabun berformula lembut, lalu bentangkan di permukaan datar tanpa diperas kencang."
         },
         {
-          "Title": "Bagaimana cara merawat kain rajutan tangan?",
-          "Description": "Gunakan air dingin dan detergen lembut, cuci dengan tangan tanpa memeras kuat, lalu keringkan di bidang datar."
+          "Title": "Bagaimana cara mengikuti kelas merajut gratis?",
+          "Description": "Silakan langsung datang ke studio kami di Margahayu Raya No. 12 setiap Sabtu pagi mulai pukul 09.00 WIB."
         }
       ],
       "cta": {
-        "Title": "Ingin Melihat Koleksi Lengkap Kami?",
-        "Description": "Kunjungi katalog galeri kami atau hubungi studio untuk kolaborasi dan pesanan khusus.",
-        "CTA Label": "Lihat Semua Karya",
-        "CTA URL": "/karya"
+        "Title": "Mari Berkunjung ke Studio Kami",
+        "Description": "Datang untuk melihat proses rajut secara langsung dan temukan karya yang menyentuh hati Anda.",
+        "CTA Label": "Kunjungi Studio",
+        "CTA URL": "/tentang"
       }
     }
   },
   "wizard": {
     "answers": {
-      "confirmation": true,
       "web-type": "gallery",
-      "web-name": "uji-b79-rajutan.com",
-      "web-reason": "Galeri rajutan tangan dari perajin desa Bandung yang menjual karya rajut dan tenun dengan cerita di balik setiap helainya.",
-      "web-author": "Uji B79",
-      "contact-email": "b79@example.com",
-      "contact-company": "Uji B79 Studio",
-      "address-jalan": "Jl. Rajut No. 79",
-      "address-propinsi": 9,
-      "address-propinsiName": "Jawa Barat",
-      "address-kota": 78,
-      "address-kotaName": "Kota Bandung",
-      "address-kecamatan": 1080,
-      "address-kecamatanName": "Coblong",
-      "address-kelurahan": 13974,
-      "address-kelurahanName": "Dago",
-      "address-kodepos": "40135"
+      "web-name": "ronarajutan.com",
+      "web-reason": "Setiap tas, syal, dan hiasan dinding di Rona Rajutan dirajut tangan satu per satu di Margahayu, Bekasi — tidak ada dua karya yang benar-benar sama. Kami memakai benang katun lokal dan pewarna alami, mengerjakan pesanan dalam 7 sampai 14 hari, serta membuka kelas merajut gratis setiap Sabtu pagi di studio. Datang untuk melihat prosesnya, pulang membawa karya yang lahir dari tangan, bukan dari mesin.",
+      "web-author": "Nadia Prameswari",
+      "address-jalan": "Jl. Margahayu Raya No. 12",
+      "address-propinsi": "JAWA BARAT",
+      "address-kota": "BEKASI",
+      "address-kecamatan": "BEKASI TIMUR",
+      "address-kelurahan": "MARGAHAYU",
+      "address-kodepos": "16830",
+      "contact-email": "halo@ronarajutan.com",
+      "contact-company": "Rona Rajutan Studio",
+      "contact-logo": [],
+      "confirmation": true,
+      "detail-product": [
+        {
+          "title": "Tote Sore — katun organik",
+          "slug": "tote-sore-katun-organik",
+          "summary": "Tas tote rajutan tangan dari benang katun organik, motif anyaman ganda, muat laptop 14 inci dan botol minum.",
+          "body": "Dirajut satu per satu selama tiga hari dengan jarum 4 mm dan benang katun organik. Bagian dalam dilapisi kanvas tebal dan satu saku zip untuk dompet serta kunci. Setiap tas datang dengan kantong kain yang dijahit dari sisa benang produksi.",
+          "thumbnail": "https://placehold.co/300x300/4f3274/2d8afc?text=Tote%20Sore",
+          "largeCover": "https://placehold.co/300x300/4f3274/2d8afc?text=Tote%20Sore",
+          "date": "Sat Oct 10 2026",
+          "category": "Tas",
+          "likes": 128,
+          "author": "Nadia Prameswari",
+          "key": "-P0QJc2x98RrXB-DbJy3"
+        },
+        {
+          "title": "Syal Pagi — wol merino",
+          "slug": "syal-pagi-wol-merino",
+          "summary": "Syal lebar dari wol merino halus, diwarnai kulit bawang dan daun indigo, lembut dan tidak gatal di leher.",
+          "body": "Wol merino dipilin dobel lalu dirajut dengan pola rusuk agar lentur dan hangat tanpa berat. Pewarnaan alami dari kulit bawang dan daun indigo menghasilkan gradasi berbeda pada setiap syal. Cuci tangan dengan sabun lembut, keringkan di tempat teduh.",
+          "thumbnail": "https://placehold.co/300x300/4f3274/f6b2ff?text=Syal%20Pagi",
+          "largeCover": "https://placehold.co/300x300/4f3274/f6b2ff?text=Syal%20Pagi",
+          "date": "Sun Nov 02 2026",
+          "category": "Syal",
+          "likes": 96,
+          "author": "Nadia Prameswari",
+          "key": "-P0QJc2y32oKdhrsXX0n"
+        },
+        {
+          "title": "Macramé Dinding Tenang",
+          "slug": "macrame-dinding-tenang",
+          "summary": "Hiasan dinding macramé 60 x 90 cm dari tali katun, pola gelombang tenang untuk ruang kerja atau kamar.",
+          "body": "Dikerjakan dengan simpul persegi dan simpul gordin, digantung pada dowel kayu jati sisa produksi mebel. Tinggi 90 cm dan lebar 60 cm, cocok untuk dinding di atas meja kerja atau kepala tempat tidur. Tersedia warna krem, terakota, dan hijau zaitun.",
+          "thumbnail": "https://placehold.co/300x300/4f3274/c9b7ff?text=Macrame%20Tenang",
+          "largeCover": "https://placehold.co/300x300/4f3274/c9b7ff?text=Macrame%20Tenang",
+          "date": "Sat Nov 28 2026",
+          "category": "Dekorasi",
+          "likes": 154,
+          "author": "Nadia Prameswari",
+          "key": "-P0QJc2y_GjdNYWmeEQu"
+        }
+      ]
     },
-    "generatedAt": "2026-12-11T16:24:46.356Z"
+    "generatedAt": "2026-12-12T18:40:02.147Z"
   }
 };
 
@@ -795,15 +765,14 @@ const assets = {
   modules: {
   "@aio-ui/accordion": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.3/accordion.js"),
   "@aio-ui/animations": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.3/animations.js"),
-  "@aio-ui/article": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.3/article.js"),
   "@aio-ui/base": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.3/base.js"),
   "@aio-ui/core": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.3/core.js"),
   "@aio-ui/form": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.3/form.js"),
   "@aio-ui/form/validation-adapter": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.3/form/validation-adapter.js"),
   "@aio-ui/grid": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.3/grid.js"),
-  "@aio-ui/http-service": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.3/http-service.js"),
   "@aio-ui/input": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.3/input.js"),
   "@aio-ui/message": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.3/message.js"),
+  "@aio-ui/product": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.3/product.js"),
   "@aio-ui/router": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.3/router.js"),
   "@aio-ui/section": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.3/section.js"),
   "@aio-ui/theme": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.3/theme.js"),
@@ -816,10 +785,11 @@ const assets = {
 
 const registry = new ComponentRegistry(assets);
 registry.register("accordion", () => ({ path: "@aio-ui/accordion" }));
-registry.register("article", () => ({ path: "@aio-ui/article" }));
 registry.register("form", (data) => { const payload = data?.content ?? data; return { path: "@aio-ui/form", export: "FormBuilder", config: payload?.config, schema: payload?.schema ?? payload, modules: [{ id: "input", path: "@aio-ui/form", export: "inputFormAdapter" }, { id: "message", path: "@aio-ui/message", export: "messageFormAdapter" }, { id: "validation", path: "@aio-ui/form/validation-adapter", export: "validationFormAdapter" }] }; });
 registry.register("grid", () => ({ path: "@aio-ui/grid" }));
 registry.register("message", () => ({ path: "@aio-ui/message" }));
+registry.register("product-card", () => ({ path: "@aio-ui/product" }));
+registry.register("product-detail", () => ({ path: "@aio-ui/product" }));
 registry.register("section", () => ({ path: "@aio-ui/section" }));
 
 const pages = Object.fromEntries(PRESET.pages.map((page) => [page.id, page.content]));
@@ -851,31 +821,29 @@ const pageDefinitions = [
     "route": "home",
     "requires": [
       "accordion",
-      "article",
       "grid",
+      "product-card",
       "section"
     ]
   },
   {
     "route": "karya",
     "requires": [
-      "article",
       "grid",
-      "section"
+      "product-card"
     ]
   },
   {
     "route": "karya-detail",
     "requires": [
-      "article",
-      "section"
+      "message",
+      "product-detail"
     ]
   },
   {
     "route": "tentang",
     "requires": [
-      "form",
-      "section"
+      "form"
     ]
   }
 ];
@@ -927,7 +895,6 @@ app
   .registerModule(registry)
   .registerModule(HashRouter)
   .registerModule(DOMRenderer)
-  .registerModule(HttpService, { url: PRESET.data[0].endpoint, cacheEnabled: true })
   .registerModule(AnimationsService);
 
 /**
