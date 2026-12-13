@@ -1,31 +1,32 @@
 import { ComponentRegistry, DOMRenderer, AioApp } from "@aio-ui/core";
 import { HashRouter } from "@aio-ui/router";
+import { HttpService } from "@aio-ui/http-service";
 import { AnimationsService } from "@aio-ui/animations";
 
 /** Generated from preset.json — edit the preset, not this file. */
 const PRESET = {
-  "id": "ronarajutan-com",
+  "id": "rona-rajutan-com",
   "presetSchema": 1,
   "engine": {
     "range": "^0.3.3",
     "resolved": "0.3.3"
   },
-  "model": "gallery",
+  "model": "profile",
   "theme": "default",
   "site": {
-    "name": "ronarajutan.com",
+    "name": "rona-rajutan.com",
     "locale": "id",
-    "tagline": "Karya rajutan tangan dari Margahayu, Bekasi — lahir dari tangan, bukan dari mesin.",
+    "tagline": "Menghadirkan kehangatan anyaman tradisi ke ruang modern minimalis.",
     "seo": {
-      "title": "Rona Rajutan Studio — Rajutan Tangan dari Bekasi",
-      "description": "Tas, syal, dan hiasan dinding rajutan tangan dari benang katun lokal dan pewarna alami. Dikerjakan 7–14 hari di studio Margahayu, Bekasi.",
+      "title": "Rona Rajutan — Anyaman Tradisi untuk Ruang Modern",
+      "description": "Rona Rajutan menghadirkan karya rajutan dan anyaman tradisi yang hangat untuk hunian modern minimalis. Pesan karya custom atau kunjungi studio kami.",
       "keywords": [
-        "rajutan tangan",
-        "tas rajutan",
-        "syal wol merino",
-        "macrame",
-        "kriya bekasi",
-        "rona rajutan"
+        "rajutan",
+        "anyaman",
+        "kriya tangan",
+        "dekorasi rumah",
+        "rona rajutan",
+        "rajutan custom"
       ]
     }
   },
@@ -41,12 +42,12 @@ const PRESET = {
                 "content": [
                   {
                     "p.eyebrow": {
-                      "content": "Studio rajutan tangan · Margahayu, Bekasi"
+                      "content": "Kriya Tangan Sejak Tradisi"
                     }
                   },
                   {
                     "h1.title": {
-                      "content": "Setiap simpul punya cerita, tidak ada dua yang sama",
+                      "content": "Kehangatan Anyaman Tradisi untuk Ruang Modern Anda",
                       "attrs": {
                         "animation": "fade-in"
                       }
@@ -54,7 +55,7 @@ const PRESET = {
                   },
                   {
                     "p.description": {
-                      "content": "Tas, syal, dan hiasan dinding dirajut satu per satu dengan benang katun lokal dan pewarna alami. Datang melihat prosesnya, pulang membawa karya yang lahir dari tangan, bukan dari mesin."
+                      "content": "Rona Rajutan merangkai benang dan serat alami menjadi karya yang membawa rasa hangat, tenang, dan personal ke setiap sudut rumah."
                     }
                   },
                   {
@@ -64,15 +65,15 @@ const PRESET = {
                           "a.button": {
                             "content": "Lihat Karya",
                             "attrs": {
-                              "href": "/karya"
+                              "href": "/portofolio"
                             }
                           }
                         },
                         {
-                          "a.button-outline": {
-                            "content": "Ikut Kelas Merajut",
+                          "a.button.secondary": {
+                            "content": "Hubungi Kami",
                             "attrs": {
-                              "href": "#kelas"
+                              "href": "/kontak"
                             }
                           }
                         }
@@ -83,123 +84,81 @@ const PRESET = {
               }
             },
             {
-              "section#tentang-ringkas": {
+              "section#tentang": {
                 "content": [
                   {
                     "h2": {
-                      "content": "Dirajut di Margahayu, sejak awal dari tangan"
+                      "content": "Tentang Rona Rajutan"
                     }
                   },
                   {
                     "p": {
-                      "content": "Rona Rajutan Studio dikerjakan oleh Nadia Prameswari bersama perajut tetangga di Margahayu Raya. Kami memakai benang katun lokal, wol merino, dan pewarna alami dari kulit bawang serta daun indigo. Pesanan dikerjakan dalam 7 sampai 14 hari."
+                      "content": "Berawal dari kecintaan pada anyaman tradisi, kami mengolah teknik turun-temurun menjadi karya yang relevan bagi gaya hidup modern. Setiap helai dikerjakan dengan tangan, sehingga tidak ada dua karya yang benar-benar sama."
+                    }
+                  },
+                  {
+                    "p": {
+                      "content": "Kami percaya benda yang dibuat dengan sabar akan menghadirkan ketenangan bagi penghuninya."
                     }
                   }
                 ]
               }
             },
             {
-              "section#karya-pilihan": {
+              "section#layanan": {
                 "content": [
                   {
                     "h2": {
-                      "content": "Karya pilihan"
+                      "content": "Yang Kami Kerjakan"
                     }
                   },
                   {
-                    "div#karya-grid": {
+                    "div#layanan-grid": {
+                      "builder": "grid",
                       "content": [
                         {
-                          "article.card": {
+                          "div.card": {
                             "content": [
                               {
-                                "img": {
-                                  "attrs": {
-                                    "src": "https://placehold.co/300x300/4f3274/2d8afc?text=Tote%20Sore",
-                                    "alt": "Tote Sore katun organik"
-                                  }
-                                }
-                              },
-                              {
                                 "h3": {
-                                  "content": "Tote Sore — katun organik"
+                                  "content": "Rajutan Custom"
                                 }
                               },
                               {
                                 "p": {
-                                  "content": "Tas tote rajutan tangan, motif anyaman ganda, muat laptop 14 inci dan botol minum."
-                                }
-                              },
-                              {
-                                "a": {
-                                  "content": "Lihat detail",
-                                  "attrs": {
-                                    "href": "/karya/tote-sore-katun-organik"
-                                  }
+                                  "content": "Selimut, syal, dan sarung bantal yang dibuat sesuai ukuran, warna, dan cerita Anda."
                                 }
                               }
                             ]
                           }
                         },
                         {
-                          "article.card": {
+                          "div.card": {
                             "content": [
                               {
-                                "img": {
-                                  "attrs": {
-                                    "src": "https://placehold.co/300x300/4f3274/f6b2ff?text=Syal%20Pagi",
-                                    "alt": "Syal Pagi wol merino"
-                                  }
-                                }
-                              },
-                              {
                                 "h3": {
-                                  "content": "Syal Pagi — wol merino"
+                                  "content": "Dekorasi Anyaman"
                                 }
                               },
                               {
                                 "p": {
-                                  "content": "Syal lebar wol merino halus, diwarnai kulit bawang dan daun indigo, lembut di leher."
-                                }
-                              },
-                              {
-                                "a": {
-                                  "content": "Lihat detail",
-                                  "attrs": {
-                                    "href": "/karya/syal-pagi-wol-merino"
-                                  }
+                                  "content": "Keranjang, lampu gantung, dan aksen dinding dari serat alami pilihan."
                                 }
                               }
                             ]
                           }
                         },
                         {
-                          "article.card": {
+                          "div.card": {
                             "content": [
                               {
-                                "img": {
-                                  "attrs": {
-                                    "src": "https://placehold.co/300x300/4f3274/c9b7ff?text=Macrame%20Tenang",
-                                    "alt": "Macramé Dinding Tenang"
-                                  }
-                                }
-                              },
-                              {
                                 "h3": {
-                                  "content": "Macramé Dinding Tenang"
+                                  "content": "Koleksi Hadiah"
                                 }
                               },
                               {
                                 "p": {
-                                  "content": "Hiasan dinding macramé 60 x 90 cm dari tali katun, pola gelombang tenang."
-                                }
-                              },
-                              {
-                                "a": {
-                                  "content": "Lihat detail",
-                                  "attrs": {
-                                    "href": "/karya/macrame-dinding-tenang"
-                                  }
+                                  "content": "Paket hadiah rajutan untuk momen istimewa, lengkap dengan kartu pesan."
                                 }
                               }
                             ]
@@ -212,104 +171,21 @@ const PRESET = {
               }
             },
             {
-              "section#kelas": {
+              "section#portofolio": {
                 "content": [
                   {
                     "h2": {
-                      "content": "Kelas merajut gratis, setiap Sabtu pagi"
+                      "content": "Karya Pilihan"
                     }
                   },
                   {
                     "p": {
-                      "content": "Bawa jarum dan benang sendiri atau pakai bahan studio. Kelas dimulai pukul 09.00 di Jl. Margahayu Raya No. 12, Bekasi Timur. Tidak perlu pengalaman sebelumnya — cukup datang dan duduk melingkar."
-                    }
-                  }
-                ]
-              }
-            },
-            {
-              "section#kontak": {
-                "content": [
-                  {
-                    "h2": {
-                      "content": "Mampir ke studio"
-                    }
-                  },
-                  {
-                    "p": {
-                      "content": "Rona Rajutan Studio · Jl. Margahayu Raya No. 12, Margahayu, Bekasi Timur, Kota Bekasi, Jawa Barat 16830"
-                    }
-                  },
-                  {
-                    "p": {
-                      "content": "Surel: halo@ronarajutan.com"
-                    }
-                  },
-                  {
-                    "div#contact-form": {
-                      "builder": "form",
-                      "content": {
-                        "config": {
-                          "id": "kontak",
-                          "multistep": false
-                        },
-                        "schema": [
-                          {
-                            "id": "pesan",
-                            "title": "Kirim Pesan",
-                            "group": [
-                              {
-                                "type": "text",
-                                "id": "name",
-                                "label": "Nama",
-                                "placeholder": "Nama lengkap"
-                              },
-                              {
-                                "type": "email",
-                                "id": "email",
-                                "label": "Email",
-                                "placeholder": "nama@contoh.com"
-                              },
-                              {
-                                "type": "textarea",
-                                "id": "message",
-                                "label": "Pesan",
-                                "placeholder": "Ceritakan pesanan atau pertanyaanmu"
-                              }
-                            ]
-                          }
-                        ]
-                      }
-                    }
-                  }
-                ]
-              }
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "karya",
-      "route": "/karya",
-      "content": {
-        "main#karya": {
-          "content": [
-            {
-              "section#daftar-karya": {
-                "content": [
-                  {
-                    "h1": {
-                      "content": "Karya rajutan tangan"
-                    }
-                  },
-                  {
-                    "p": {
-                      "content": "Tiga karya yang sedang tersedia di studio. Setiap pesanan dikerjakan 7 sampai 14 hari setelah warna dan ukuran disepakati."
+                      "content": "Sebagian karya yang telah kami selesaikan untuk pelanggan dan mitra."
                     }
                   },
                   {
                     "div#karya-grid": {
+                      "builder": "grid",
                       "content": [
                         {
                           "article.card": {
@@ -317,27 +193,19 @@ const PRESET = {
                               {
                                 "img": {
                                   "attrs": {
-                                    "src": "https://placehold.co/300x300/4f3274/2d8afc?text=Tote%20Sore",
-                                    "alt": "Tote Sore katun organik"
+                                    "src": "https://placehold.co/300x300/4f3274/2d8afc?text=Architecto patruus auctor.",
+                                    "alt": "Architecto patruus auctor."
                                   }
                                 }
                               },
                               {
-                                "h2": {
-                                  "content": "Tote Sore — katun organik"
+                                "h3": {
+                                  "content": "Architecto patruus auctor."
                                 }
                               },
                               {
                                 "p": {
-                                  "content": "Tas tote rajutan tangan dari benang katun organik, motif anyaman ganda, muat laptop 14 inci dan botol minum."
-                                }
-                              },
-                              {
-                                "a": {
-                                  "content": "Lihat detail",
-                                  "attrs": {
-                                    "href": "/karya/tote-sore-katun-organik"
-                                  }
+                                  "content": "Thalassinus arbustum distinctio amor censura cito quidem virga tersus curo centum coruscus arbustum victus amoveo reiciendis carus stillicidium admitto infit paulatim."
                                 }
                               }
                             ]
@@ -349,27 +217,19 @@ const PRESET = {
                               {
                                 "img": {
                                   "attrs": {
-                                    "src": "https://placehold.co/300x300/4f3274/f6b2ff?text=Syal%20Pagi",
-                                    "alt": "Syal Pagi wol merino"
+                                    "src": "https://placehold.co/300x300/4f3274/f6b2ff?text=Omnis sequi deorsum tutamen clementia.",
+                                    "alt": "Omnis sequi deorsum tutamen clementia."
                                   }
                                 }
                               },
                               {
-                                "h2": {
-                                  "content": "Syal Pagi — wol merino"
+                                "h3": {
+                                  "content": "Omnis sequi deorsum tutamen clementia."
                                 }
                               },
                               {
                                 "p": {
-                                  "content": "Syal lebar dari wol merino halus, diwarnai kulit bawang dan daun indigo, lembut dan tidak gatal di leher."
-                                }
-                              },
-                              {
-                                "a": {
-                                  "content": "Lihat detail",
-                                  "attrs": {
-                                    "href": "/karya/syal-pagi-wol-merino"
-                                  }
+                                  "content": "Tepidus vestrum distinctio adhaero urbs pauper tricesimus sol veritatis viduo cumque varius delectatio ea ea acerbitas adnuo audax carmen denuncio adsum tyrannus depopulo."
                                 }
                               }
                             ]
@@ -381,27 +241,19 @@ const PRESET = {
                               {
                                 "img": {
                                   "attrs": {
-                                    "src": "https://placehold.co/300x300/4f3274/c9b7ff?text=Macrame%20Tenang",
-                                    "alt": "Macramé Dinding Tenang"
+                                    "src": "https://placehold.co/300x300/4f3274/c9b7ff?text=Cumque benigne iste.",
+                                    "alt": "Cumque benigne iste."
                                   }
                                 }
                               },
                               {
-                                "h2": {
-                                  "content": "Macramé Dinding Tenang"
+                                "h3": {
+                                  "content": "Cumque benigne iste."
                                 }
                               },
                               {
                                 "p": {
-                                  "content": "Hiasan dinding macramé 60 x 90 cm dari tali katun, pola gelombang tenang untuk ruang kerja atau kamar."
-                                }
-                              },
-                              {
-                                "a": {
-                                  "content": "Lihat detail",
-                                  "attrs": {
-                                    "href": "/karya/macrame-dinding-tenang"
-                                  }
+                                  "content": "Truculenter civis conicio stipes cultellus blanditiis quidem alienus vallum communis amissio alioqui strues addo minima adinventitias acerbitas labore adflicto."
                                 }
                               }
                             ]
@@ -412,83 +264,25 @@ const PRESET = {
                   }
                 ]
               }
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "karya-detail",
-      "route": "/karya/:slug",
-      "content": {
-        "main#karya-detail": {
-          "content": [
+            },
             {
-              "article#detail": {
+              "section#cta": {
                 "content": [
                   {
-                    "h1": {
-                      "content": "Tote Sore — katun organik"
-                    }
-                  },
-                  {
-                    "p.meta": {
-                      "content": "Kategori: Tas · Dirajut oleh Nadia Prameswari · 10 Oktober 2026"
-                    }
-                  },
-                  {
-                    "img": {
-                      "attrs": {
-                        "src": "https://placehold.co/300x300/4f3274/2d8afc?text=Tote%20Sore",
-                        "alt": "Tote Sore katun organik"
-                      }
-                    }
-                  },
-                  {
-                    "p": {
-                      "content": "Dirajut satu per satu selama tiga hari dengan jarum 4 mm dan benang katun organik. Bagian dalam dilapisi kanvas tebal dan satu saku zip untuk dompet serta kunci. Setiap tas datang dengan kantong kain yang dijahit dari sisa benang produksi."
-                    }
-                  },
-                  {
                     "h2": {
-                      "content": "Syal Pagi — wol merino"
-                    }
-                  },
-                  {
-                    "p.meta": {
-                      "content": "Kategori: Syal · Dirajut oleh Nadia Prameswari · 2 November 2026"
+                      "content": "Punya Ide Karya Sendiri?"
                     }
                   },
                   {
                     "p": {
-                      "content": "Wol merino dipilin dobel lalu dirajut dengan pola rusuk agar lentur dan hangat tanpa berat. Pewarnaan alami dari kulit bawang dan daun indigo menghasilkan gradasi berbeda pada setiap syal. Cuci tangan dengan sabun lembut, keringkan di tempat teduh."
-                    }
-                  },
-                  {
-                    "h2": {
-                      "content": "Macramé Dinding Tenang"
-                    }
-                  },
-                  {
-                    "p.meta": {
-                      "content": "Kategori: Dekorasi · Dirajut oleh Nadia Prameswari · 28 November 2026"
-                    }
-                  },
-                  {
-                    "p": {
-                      "content": "Dikerjakan dengan simpul persegi dan simpul gordin, digantung pada dowel kayu jati sisa produksi mebel. Tinggi 90 cm dan lebar 60 cm, cocok untuk dinding di atas meja kerja atau kepala tempat tidur. Tersedia warna krem, terakota, dan hijau zaitun."
-                    }
-                  },
-                  {
-                    "p": {
-                      "content": "Ingin pesan ukuran atau warna lain? Kirim pesan lewat halaman kontak dan kami balas dalam satu hari kerja."
+                      "content": "Ceritakan warna, ukuran, dan suasana yang Anda inginkan. Kami akan membantu mewujudkannya."
                     }
                   },
                   {
                     "a.button": {
-                      "content": "Hubungi Studio",
+                      "content": "Mulai Percakapan",
                       "attrs": {
-                        "href": "/tentang#kontak"
+                        "href": "/kontak"
                       }
                     }
                   }
@@ -500,48 +294,447 @@ const PRESET = {
       }
     },
     {
-      "id": "tentang",
-      "route": "/tentang",
+      "id": "layanan",
+      "route": "/layanan",
       "content": {
-        "main#tentang": {
+        "main#layanan": {
           "content": [
             {
-              "section#cerita": {
+              "section#intro": {
                 "content": [
                   {
                     "h1": {
-                      "content": "Tentang Rona Rajutan Studio"
+                      "content": "Layanan Rona Rajutan"
                     }
                   },
                   {
                     "p": {
-                      "content": "Setiap tas, syal, dan hiasan dinding di Rona Rajutan dirajut tangan satu per satu di Margahayu, Bekasi — tidak ada dua karya yang benar-benar sama. Kami memakai benang katun lokal dan pewarna alami, mengerjakan pesanan dalam 7 sampai 14 hari, serta membuka kelas merajut gratis setiap Sabtu pagi di studio."
-                    }
-                  },
-                  {
-                    "p": {
-                      "content": "Studio ini dijalankan oleh Nadia Prameswari bersama perajut tetangga. Datang untuk melihat prosesnya, pulang membawa karya yang lahir dari tangan, bukan dari mesin."
+                      "content": "Dari rajutan custom hingga dekorasi anyaman, kami mengerjakan setiap pesanan dengan tangan dan perhatian pada detail."
                     }
                   }
                 ]
               }
             },
             {
-              "section#kontak": {
+              "section#daftar-layanan": {
                 "content": [
                   {
                     "h2": {
-                      "content": "Kontak & lokasi"
+                      "content": "Pilihan Layanan"
+                    }
+                  },
+                  {
+                    "div#layanan-list": {
+                      "builder": "accordion",
+                      "content": [
+                        {
+                          "div.item": {
+                            "content": [
+                              {
+                                "h3": {
+                                  "content": "Rajutan Custom"
+                                }
+                              },
+                              {
+                                "p": {
+                                  "content": "Selimut, syal, sarung bantal, dan pakaian rajutan yang dibuat sesuai ukuran dan warna pilihan Anda. Proses konsultasi dimulai dari diskusi bahan hingga pengiriman."
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "div.item": {
+                            "content": [
+                              {
+                                "h3": {
+                                  "content": "Dekorasi Anyaman"
+                                }
+                              },
+                              {
+                                "p": {
+                                  "content": "Keranjang, lampu gantung, dan aksen dinding dari serat alami. Cocok untuk hunian minimalis yang ingin sentuhan hangat."
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "div.item": {
+                            "content": [
+                              {
+                                "h3": {
+                                  "content": "Koleksi Hadiah"
+                                }
+                              },
+                              {
+                                "p": {
+                                  "content": "Paket hadiah rajutan untuk pernikahan, kelahiran, dan momen istimewa lainnya, lengkap dengan kartu pesan tulisan tangan."
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "div.item": {
+                            "content": [
+                              {
+                                "h3": {
+                                  "content": "Konsultasi Interior"
+                                }
+                              },
+                              {
+                                "p": {
+                                  "content": "Bantuan memilih karya rajutan dan anyaman yang sesuai dengan palet warna serta tata ruang Anda."
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "section#proses": {
+                "content": [
+                  {
+                    "h2": {
+                      "content": "Cara Kami Bekerja"
+                    }
+                  },
+                  {
+                    "ol": {
+                      "content": [
+                        {
+                          "li": {
+                            "content": "Diskusi kebutuhan dan suasana yang diinginkan."
+                          }
+                        },
+                        {
+                          "li": {
+                            "content": "Pemilihan bahan dan penetapan rancangan."
+                          }
+                        },
+                        {
+                          "li": {
+                            "content": "Pengerjaan dengan tangan oleh perajin kami."
+                          }
+                        },
+                        {
+                          "li": {
+                            "content": "Pemeriksaan akhir dan pengiriman."
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "section#cta-layanan": {
+                "content": [
+                  {
+                    "h2": {
+                      "content": "Siap Memulai?"
                     }
                   },
                   {
                     "p": {
-                      "content": "Rona Rajutan Studio · Jl. Margahayu Raya No. 12, Margahayu, Bekasi Timur, Kota Bekasi, Jawa Barat 16830"
+                      "content": "Hubungi kami untuk membicarakan pesanan Anda."
+                    }
+                  },
+                  {
+                    "a.button": {
+                      "content": "Hubungi Kami",
+                      "attrs": {
+                        "href": "/kontak"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "portofolio",
+      "route": "/portofolio",
+      "content": {
+        "main#portofolio": {
+          "content": [
+            {
+              "section#intro": {
+                "content": [
+                  {
+                    "h1": {
+                      "content": "Portofolio Karya"
                     }
                   },
                   {
                     "p": {
-                      "content": "Surel: halo@ronarajutan.com"
+                      "content": "Kumpulan karya rajutan dan anyaman yang telah kami kerjakan untuk pelanggan, mitra, dan ruang publik."
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "section#karya": {
+                "content": [
+                  {
+                    "h2": {
+                      "content": "Karya Terbaru"
+                    }
+                  },
+                  {
+                    "div#karya-grid": {
+                      "builder": "grid",
+                      "content": [
+                        {
+                          "article.card": {
+                            "content": [
+                              {
+                                "img": {
+                                  "attrs": {
+                                    "src": "https://placehold.co/300x300/4f3274/2d8afc?text=Architecto patruus auctor.",
+                                    "alt": "Architecto patruus auctor."
+                                  }
+                                }
+                              },
+                              {
+                                "h3": {
+                                  "content": "Architecto patruus auctor."
+                                }
+                              },
+                              {
+                                "p": {
+                                  "content": "Thalassinus arbustum distinctio amor censura cito quidem virga tersus curo centum coruscus arbustum victus amoveo reiciendis carus stillicidium admitto infit paulatim."
+                                }
+                              },
+                              {
+                                "p.meta": {
+                                  "content": "Renungan · Jayeng Pratama"
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "article.card": {
+                            "content": [
+                              {
+                                "img": {
+                                  "attrs": {
+                                    "src": "https://placehold.co/300x300/4f3274/f6b2ff?text=Omnis sequi deorsum tutamen clementia.",
+                                    "alt": "Omnis sequi deorsum tutamen clementia."
+                                  }
+                                }
+                              },
+                              {
+                                "h3": {
+                                  "content": "Omnis sequi deorsum tutamen clementia."
+                                }
+                              },
+                              {
+                                "p": {
+                                  "content": "Tepidus vestrum distinctio adhaero urbs pauper tricesimus sol veritatis viduo cumque varius delectatio ea ea acerbitas adnuo audax carmen denuncio adsum tyrannus depopulo."
+                                }
+                              },
+                              {
+                                "p.meta": {
+                                  "content": "Kotbah · Edison Rahardian"
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "article.card": {
+                            "content": [
+                              {
+                                "img": {
+                                  "attrs": {
+                                    "src": "https://placehold.co/300x300/4f3274/c9b7ff?text=Cumque benigne iste.",
+                                    "alt": "Cumque benigne iste."
+                                  }
+                                }
+                              },
+                              {
+                                "h3": {
+                                  "content": "Cumque benigne iste."
+                                }
+                              },
+                              {
+                                "p": {
+                                  "content": "Truculenter civis conicio stipes cultellus blanditiis quidem alienus vallum communis amissio alioqui strues addo minima adinventitias acerbitas labore adflicto."
+                                }
+                              },
+                              {
+                                "p.meta": {
+                                  "content": "Renungan Harian · Latika Mahestri"
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "article.card": {
+                            "content": [
+                              {
+                                "img": {
+                                  "attrs": {
+                                    "src": "https://placehold.co/300x300/4f3274/ac68ff?text=Agnitio virga theatrum.",
+                                    "alt": "Agnitio virga theatrum."
+                                  }
+                                }
+                              },
+                              {
+                                "h3": {
+                                  "content": "Agnitio virga theatrum."
+                                }
+                              },
+                              {
+                                "p": {
+                                  "content": "Appono suscipio calco aliquam eius tardus odit spectaculum tremo tantum vado audeo cum succedo cui tabula desipio vero cado."
+                                }
+                              },
+                              {
+                                "p.meta": {
+                                  "content": "Inspirasi · Winarno Banawa"
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "article.card": {
+                            "content": [
+                              {
+                                "img": {
+                                  "attrs": {
+                                    "src": "https://placehold.co/300x300/4f3274/ff3700?text=Cupio textus utrum asper.",
+                                    "alt": "Cupio textus utrum asper."
+                                  }
+                                }
+                              },
+                              {
+                                "h3": {
+                                  "content": "Cupio textus utrum asper."
+                                }
+                              },
+                              {
+                                "p": {
+                                  "content": "Ascisco callide aut considero crastinus paens adfectus cerno adfero cupio magnam carmen calco capitulus verus usitas stultus."
+                                }
+                              },
+                              {
+                                "p.meta": {
+                                  "content": "Kesaksian · Caket Caket Prasasta"
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "section#cta-portofolio": {
+                "content": [
+                  {
+                    "h2": {
+                      "content": "Ingin Karya Serupa?"
+                    }
+                  },
+                  {
+                    "p": {
+                      "content": "Kami senang membantu mewujudkan karya yang sesuai dengan ruang Anda."
+                    }
+                  },
+                  {
+                    "a.button": {
+                      "content": "Hubungi Kami",
+                      "attrs": {
+                        "href": "/kontak"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "kontak",
+      "route": "/kontak",
+      "content": {
+        "main#kontak": {
+          "content": [
+            {
+              "section#intro": {
+                "content": [
+                  {
+                    "h1": {
+                      "content": "Hubungi Rona Rajutan"
+                    }
+                  },
+                  {
+                    "p": {
+                      "content": "Sampaikan kebutuhan Anda melalui formulir di bawah atau datang langsung ke studio kami."
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "section#info": {
+                "content": [
+                  {
+                    "h2": {
+                      "content": "Informasi Kontak"
+                    }
+                  },
+                  {
+                    "ul": {
+                      "content": [
+                        {
+                          "li": {
+                            "content": "Email: rona@example.com"
+                          }
+                        },
+                        {
+                          "li": {
+                            "content": "Perusahaan: PT. Rajutan Merah"
+                          }
+                        },
+                        {
+                          "li": {
+                            "content": "Alamat: Jalan kilat menyambar no.23, Kode Pos 17125"
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "section#form": {
+                "content": [
+                  {
+                    "h2": {
+                      "content": "Kirim Pesan"
                     }
                   },
                   {
@@ -549,13 +742,13 @@ const PRESET = {
                       "builder": "form",
                       "content": {
                         "config": {
-                          "id": "kontak",
+                          "id": "contact",
                           "multistep": false
                         },
                         "schema": [
                           {
-                            "id": "pesan",
-                            "title": "Kirim Pesan",
+                            "id": "person",
+                            "title": "Data Diri",
                             "group": [
                               {
                                 "type": "text",
@@ -567,13 +760,25 @@ const PRESET = {
                                 "type": "email",
                                 "id": "email",
                                 "label": "Email",
-                                "placeholder": "nama@contoh.com"
+                                "placeholder": "nama@email.com"
                               },
+                              {
+                                "type": "tel",
+                                "id": "phone",
+                                "label": "Nomor Telepon",
+                                "placeholder": "08xx xxxx xxxx"
+                              }
+                            ]
+                          },
+                          {
+                            "id": "pesan",
+                            "title": "Pesan",
+                            "group": [
                               {
                                 "type": "textarea",
                                 "id": "message",
                                 "label": "Pesan",
-                                "placeholder": "Ceritakan pesanan atau pertanyaanmu"
+                                "placeholder": "Ceritakan kebutuhan Anda"
                               }
                             ]
                           }
@@ -586,6 +791,64 @@ const PRESET = {
             }
           ]
         }
+      }
+    }
+  ],
+  "data": [
+    {
+      "id": "profile",
+      "sheet": "profile",
+      "endpoint": "https://script.google.com/macros/s/AKfycbyROuLghOk80adePxQTF1c0r5_7nLOYvd7FwPXkpfgZZjm2Poz-Al6Y241fXb2bAortTw/exec",
+      "params": {
+        "apiKey": "CMSrzy78p3hibvuwzv8"
+      }
+    },
+    {
+      "id": "content",
+      "sheet": "content",
+      "endpoint": "https://script.google.com/macros/s/AKfycbyROuLghOk80adePxQTF1c0r5_7nLOYvd7FwPXkpfgZZjm2Poz-Al6Y241fXb2bAortTw/exec",
+      "params": {
+        "apiKey": "CMSrzy78p3hibvuwzv8"
+      }
+    },
+    {
+      "id": "homepage_hero",
+      "sheet": "homepage_hero",
+      "endpoint": "https://script.google.com/macros/s/AKfycbyROuLghOk80adePxQTF1c0r5_7nLOYvd7FwPXkpfgZZjm2Poz-Al6Y241fXb2bAortTw/exec",
+      "params": {
+        "apiKey": "CMSrzy78p3hibvuwzv8"
+      }
+    },
+    {
+      "id": "homepage_about",
+      "sheet": "homepage_about",
+      "endpoint": "https://script.google.com/macros/s/AKfycbyROuLghOk80adePxQTF1c0r5_7nLOYvd7FwPXkpfgZZjm2Poz-Al6Y241fXb2bAortTw/exec",
+      "params": {
+        "apiKey": "CMSrzy78p3hibvuwzv8"
+      }
+    },
+    {
+      "id": "homepage_benefits",
+      "sheet": "homepage_benefits",
+      "endpoint": "https://script.google.com/macros/s/AKfycbyROuLghOk80adePxQTF1c0r5_7nLOYvd7FwPXkpfgZZjm2Poz-Al6Y241fXb2bAortTw/exec",
+      "params": {
+        "apiKey": "CMSrzy78p3hibvuwzv8"
+      }
+    },
+    {
+      "id": "homepage_faq",
+      "sheet": "homepage_faq",
+      "endpoint": "https://script.google.com/macros/s/AKfycbyROuLghOk80adePxQTF1c0r5_7nLOYvd7FwPXkpfgZZjm2Poz-Al6Y241fXb2bAortTw/exec",
+      "params": {
+        "apiKey": "CMSrzy78p3hibvuwzv8"
+      }
+    },
+    {
+      "id": "homepage_cta",
+      "sheet": "homepage_cta",
+      "endpoint": "https://script.google.com/macros/s/AKfycbyROuLghOk80adePxQTF1c0r5_7nLOYvd7FwPXkpfgZZjm2Poz-Al6Y241fXb2bAortTw/exec",
+      "params": {
+        "apiKey": "CMSrzy78p3hibvuwzv8"
       }
     }
   ],
@@ -678,125 +941,141 @@ const PRESET = {
     },
     "content": {
       "hero": {
-        "Eyebrow": "Studio rajutan tangan · Margahayu, Bekasi",
-        "Title": "Setiap simpul punya cerita, tidak ada dua yang sama",
-        "Description": "Tas, syal, dan hiasan dinding dirajut satu per satu dengan benang katun lokal dan pewarna alami. Datang melihat prosesnya, pulang membawa karya yang lahir dari tangan, bukan dari mesin.",
-        "Image": "https://placehold.co/600x400/4f3274/2d8afc?text=Rona%20Rajutan",
+        "Eyebrow": "Kriya Tangan Sejak Tradisi",
+        "Title": "Kehangatan Anyaman Tradisi untuk Ruang Modern Anda",
+        "Description": "Rona Rajutan merangkai benang dan serat alami menjadi karya yang membawa rasa hangat, tenang, dan personal ke setiap sudut rumah.",
+        "Image": "https://placehold.co/1200x800/4f3274/2d8afc?text=Rona+Rajutan",
         "CTA Label": "Lihat Karya",
-        "CTA URL": "/karya"
+        "CTA URL": "/portofolio"
       },
       "about": {
-        "Title": "Dirajut di Margahayu, dari tangan ke tangan",
-        "Description": "Rona Rajutan Studio dikerjakan oleh Nadia Prameswari bersama perajut tetangga. Kami memakai benang katun lokal, wol merino, dan pewarna alami dari kulit bawang serta daun indigo. Pesanan dikerjakan dalam 7 sampai 14 hari.",
-        "Image": "https://placehold.co/600x400/4f3274/c9b7ff?text=Proses%20Merajut"
+        "Title": "Tentang Rona Rajutan",
+        "Description": "Berawal dari kecintaan pada anyaman tradisi, kami mengolah teknik turun-temurun menjadi karya yang relevan bagi gaya hidup modern. Setiap helai dikerjakan dengan tangan, sehingga tidak ada dua karya yang benar-benar sama.",
+        "Image": "https://placehold.co/800x600/4f3274/c9b7ff?text=Studio+Rona"
       },
       "benefits": [
         {
-          "Title": "Rajutan tangan, bukan mesin",
-          "Description": "Setiap karya dikerjakan satu per satu, jadi tidak ada dua yang benar-benar sama.",
-          "Image": "https://placehold.co/300x300/4f3274/2d8afc?text=Simpul"
+          "Title": "Rajutan Custom",
+          "Description": "Selimut, syal, dan sarung bantal yang dibuat sesuai ukuran, warna, dan cerita Anda.",
+          "Image": "https://placehold.co/400x300/4f3274/2d8afc?text=Rajutan+Custom"
         },
         {
-          "Title": "Benang lokal & pewarna alami",
-          "Description": "Katun lokal dan wol merino diwarnai kulit bawang serta daun indigo.",
-          "Image": "https://placehold.co/300x300/4f3274/f6b2ff?text=Pewarna"
+          "Title": "Dekorasi Anyaman",
+          "Description": "Keranjang, lampu gantung, dan aksen dinding dari serat alami pilihan.",
+          "Image": "https://placehold.co/400x300/4f3274/f6b2ff?text=Dekorasi+Anyaman"
         },
         {
-          "Title": "Pesanan 7–14 hari",
-          "Description": "Warna dan ukuran disepakati dulu, lalu karya dikerjakan khusus untukmu.",
-          "Image": "https://placehold.co/300x300/4f3274/c9b7ff?text=Pesanan"
-        },
-        {
-          "Title": "Kelas merajut gratis",
-          "Description": "Setiap Sabtu pagi di studio, terbuka untuk yang belum pernah merajut.",
-          "Image": "https://placehold.co/300x300/4f3274/2d8afc?text=Kelas"
+          "Title": "Koleksi Hadiah",
+          "Description": "Paket hadiah rajutan untuk momen istimewa, lengkap dengan kartu pesan.",
+          "Image": "https://placehold.co/400x300/4f3274/ac68ff?text=Koleksi+Hadiah"
         }
       ],
       "faq": [
         {
-          "Title": "Berapa lama pesanan dikerjakan?",
-          "Description": "Tujuh sampai empat belas hari setelah warna dan ukuran disepakati."
+          "Title": "Apakah bisa memesan ukuran khusus?",
+          "Description": "Bisa. Kami menerima pesanan dengan ukuran, warna, dan bahan yang disesuaikan dengan kebutuhan Anda."
         },
         {
-          "Title": "Bisa pesan warna atau ukuran lain?",
-          "Description": "Bisa. Kirim pesan lewat formulir kontak dan kami balas dalam satu hari kerja."
+          "Title": "Berapa lama proses pengerjaan?",
+          "Description": "Waktu pengerjaan bergantung pada tingkat kerumitan, umumnya dua hingga empat minggu setelah rancangan disetujui."
         },
         {
-          "Title": "Apakah kelas merajut berbayar?",
-          "Description": "Tidak. Kelas gratis setiap Sabtu pukul 09.00 di studio Margahayu."
-        },
-        {
-          "Title": "Bagaimana cara merawat karya rajutan?",
-          "Description": "Cuci tangan dengan sabun lembut, lalu keringkan di tempat teduh tanpa diperas."
+          "Title": "Apakah melayani pengiriman luar kota?",
+          "Description": "Ya, kami mengirim karya ke seluruh Indonesia dengan pengemasan yang aman."
         }
       ],
       "cta": {
-        "Title": "Mampir ke studio atau ikut kelas Sabtu",
-        "Description": "Jl. Margahayu Raya No. 12, Margahayu, Bekasi Timur. Kelas merajut gratis setiap Sabtu pagi.",
-        "CTA Label": "Hubungi Studio",
-        "CTA URL": "/tentang#kontak"
+        "Title": "Punya Ide Karya Sendiri?",
+        "Description": "Ceritakan warna, ukuran, dan suasana yang Anda inginkan. Kami akan membantu mewujudkannya.",
+        "CTA Label": "Mulai Percakapan",
+        "CTA URL": "/kontak"
       }
     }
   },
   "wizard": {
     "answers": {
-      "web-type": "gallery",
-      "web-name": "ronarajutan.com",
-      "web-reason": "Setiap tas, syal, dan hiasan dinding di Rona Rajutan dirajut tangan satu per satu di Margahayu, Bekasi — tidak ada dua karya yang benar-benar sama. Kami memakai benang katun lokal dan pewarna alami, mengerjakan pesanan dalam 7 sampai 14 hari, serta membuka kelas merajut gratis setiap Sabtu pagi di studio. Datang untuk melihat prosesnya, pulang membawa karya yang lahir dari tangan, bukan dari mesin.",
-      "web-author": "Nadia Prameswari",
-      "address-jalan": "Jl. Margahayu Raya No. 12",
-      "address-propinsi": "JAWA BARAT",
-      "address-kota": "BEKASI",
-      "address-kecamatan": "BEKASI TIMUR",
-      "address-kelurahan": "MARGAHAYU",
-      "address-kodepos": "16830",
-      "contact-email": "halo@ronarajutan.com",
-      "contact-company": "Rona Rajutan Studio",
-      "contact-logo": [],
+      "web-type": "profile",
+      "web-name": "rona-rajutan.com",
+      "web-reason": "Menghadirkan kehangatan anyaman tradisi ke ruang modern minimalis.",
+      "web-author": "",
+      "contact-email": "rona@example.com",
+      "contact-company": "PT. Rajutan Merah",
+      "address-jalan": "Jalan kilat menyambar no.23",
+      "address-propinsi": "12",
+      "address-kota": "172",
+      "address-kecamatan": "2513",
+      "address-kelurahan": "27580",
+      "address-kodepos": "17125",
       "confirmation": true,
       "detail-product": [
         {
-          "title": "Tote Sore — katun organik",
-          "slug": "tote-sore-katun-organik",
-          "summary": "Tas tote rajutan tangan dari benang katun organik, motif anyaman ganda, muat laptop 14 inci dan botol minum.",
-          "body": "Dirajut satu per satu selama tiga hari dengan jarum 4 mm dan benang katun organik. Bagian dalam dilapisi kanvas tebal dan satu saku zip untuk dompet serta kunci. Setiap tas datang dengan kantong kain yang dijahit dari sisa benang produksi.",
-          "thumbnail": "https://placehold.co/300x300/4f3274/2d8afc?text=Tote%20Sore",
-          "largeCover": "https://placehold.co/300x300/4f3274/2d8afc?text=Tote%20Sore",
-          "date": "Sat Oct 10 2026",
-          "category": "Tas",
-          "likes": 128,
-          "author": "Nadia Prameswari",
+          "title": "Architecto patruus auctor.",
+          "slug": "Architecto-patruus-auctor.",
+          "summary": "Thalassinus arbustum distinctio amor censura cito quidem virga tersus curo centum coruscus arbustum victus amoveo reiciendis carus stillicidium admitto infit paulatim.;",
+          "body": "Sustineo adiuvo arca audacia incidunt. Valens capio vilitas comparo tres subnecto infit audeo. Consequatur quibusdam combibo. Degero cras aequitas demo accusantium constans tamdiu crastinus vergo. Candidus corrupti suffoco desparatus. Solus color praesentium denique voluptatibus.;",
+          "thumbnail": "https://placehold.co/300x300/4f3274/2d8afc?text=Architecto patruus auctor.",
+          "largeCover": "https://placehold.co/300x300/4f3274/2d8afc?text=Architecto patruus auctor.",
+          "date": "Sat Mar 27 2027",
+          "category": "Renungan",
+          "likes": 2408,
+          "author": "Jayeng Pratama",
           "key": "-P0QJc2x98RrXB-DbJy3"
         },
         {
-          "title": "Syal Pagi — wol merino",
-          "slug": "syal-pagi-wol-merino",
-          "summary": "Syal lebar dari wol merino halus, diwarnai kulit bawang dan daun indigo, lembut dan tidak gatal di leher.",
-          "body": "Wol merino dipilin dobel lalu dirajut dengan pola rusuk agar lentur dan hangat tanpa berat. Pewarnaan alami dari kulit bawang dan daun indigo menghasilkan gradasi berbeda pada setiap syal. Cuci tangan dengan sabun lembut, keringkan di tempat teduh.",
-          "thumbnail": "https://placehold.co/300x300/4f3274/f6b2ff?text=Syal%20Pagi",
-          "largeCover": "https://placehold.co/300x300/4f3274/f6b2ff?text=Syal%20Pagi",
-          "date": "Sun Nov 02 2026",
-          "category": "Syal",
-          "likes": 96,
-          "author": "Nadia Prameswari",
+          "title": "Omnis sequi deorsum tutamen clementia.",
+          "slug": "Omnis-sequi-deorsum-tutamen-clementia.",
+          "summary": "Tepidus vestrum distinctio adhaero urbs pauper tricesimus sol veritatis viduo cumque varius delectatio ea ea acerbitas adnuo audax carmen denuncio adsum tyrannus depopulo.;",
+          "body": "Supra cavus approbo texo clarus decor. Tolero solio ipsa viscus contego coaegresco cunabula derideo sapiente temeritas. Corona dens adamo stabilis aptus maxime sufficio debeo. Vos totam audentia. Coerceo aperiam coniecto debilito summisse dedico utrum certus campana statim. Curiositas corporis delego veritatis coniecto alius ambitus.;",
+          "thumbnail": "https://placehold.co/300x300/4f3274/f6b2ff?text=Omnis sequi deorsum tutamen clementia.",
+          "largeCover": "https://placehold.co/300x300/4f3274/f6b2ff?text=Omnis sequi deorsum tutamen clementia.",
+          "date": "Mon Feb 01 2027",
+          "category": "Kotbah",
+          "likes": 2515,
+          "author": "Edison Rahardian",
           "key": "-P0QJc2y32oKdhrsXX0n"
         },
         {
-          "title": "Macramé Dinding Tenang",
-          "slug": "macrame-dinding-tenang",
-          "summary": "Hiasan dinding macramé 60 x 90 cm dari tali katun, pola gelombang tenang untuk ruang kerja atau kamar.",
-          "body": "Dikerjakan dengan simpul persegi dan simpul gordin, digantung pada dowel kayu jati sisa produksi mebel. Tinggi 90 cm dan lebar 60 cm, cocok untuk dinding di atas meja kerja atau kepala tempat tidur. Tersedia warna krem, terakota, dan hijau zaitun.",
-          "thumbnail": "https://placehold.co/300x300/4f3274/c9b7ff?text=Macrame%20Tenang",
-          "largeCover": "https://placehold.co/300x300/4f3274/c9b7ff?text=Macrame%20Tenang",
-          "date": "Sat Nov 28 2026",
-          "category": "Dekorasi",
-          "likes": 154,
-          "author": "Nadia Prameswari",
+          "title": "Cumque benigne iste.",
+          "slug": "Cumque-benigne-iste.",
+          "summary": "Truculenter civis conicio stipes cultellus blanditiis quidem alienus vallum communis amissio alioqui strues addo minima adinventitias acerbitas labore adflicto.;",
+          "body": "Ter animadverto dedecor. Aduro occaecati ciminatio summisse corona subnecto mollitia. Eos vir aliquam tendo admitto villa aer voluptates. Bellum tolero inventore dicta thermae asperiores delinquo repellat. Truculenter pecus conitor usitas tergo subseco contego stillicidium beatae. Sursum adhaero vetus certe ascit sint votum abbas dicta doloribus.;",
+          "thumbnail": "https://placehold.co/300x300/4f3274/c9b7ff?text=Cumque benigne iste.",
+          "largeCover": "https://placehold.co/300x300/4f3274/c9b7ff?text=Cumque benigne iste.",
+          "date": "Wed Mar 10 2027",
+          "category": "Renungan Harian",
+          "likes": 1124,
+          "author": "Latika Mahestri",
           "key": "-P0QJc2y_GjdNYWmeEQu"
+        },
+        {
+          "title": "Agnitio virga theatrum.",
+          "slug": "Agnitio-virga-theatrum.",
+          "summary": "Appono suscipio calco aliquam eius tardus odit spectaculum tremo tantum vado audeo cum succedo cui tabula desipio vero cado.;",
+          "body": "Aegrotatio constans brevis ventus ars ubi cena accendo eveniet voco. Animus defleo adamo peior vespillo dolorum umbra nulla. Curia cognatus tenus vado damno coerceo caritas. Praesentium vesica fugit ascit decens. Calcar thermae asperiores sum thema aurum. Arguo nam teneo tunc.;",
+          "thumbnail": "https://placehold.co/300x300/4f3274/ac68ff?text=Agnitio virga theatrum.",
+          "largeCover": "https://placehold.co/300x300/4f3274/ac68ff?text=Agnitio virga theatrum.",
+          "date": "Fri Jun 11 2027",
+          "category": "Inspirasi",
+          "likes": 1251,
+          "author": "Winarno Banawa",
+          "key": "-P0QJc2yCdQUF01H7XdJ"
+        },
+        {
+          "title": "Cupio textus utrum asper.",
+          "slug": "Cupio-textus-utrum-asper.",
+          "summary": "Ascisco callide aut considero crastinus paens adfectus cerno adfero cupio magnam carmen calco capitulus verus usitas stultus.;",
+          "body": "Tenax vestigium cribro vorax tyrannus super. Vilitas tendo tertius aestus surculus cornu sed. Ipsam cresco tempus terga. Consequatur volaticus ratione veritas tamen. Vulgo caries maxime communis advoco. Testimonium dignissimos ter amaritudo corrumpo clamo abeo omnis tabella votum.;",
+          "thumbnail": "https://placehold.co/300x300/4f3274/ff3700?text=Cupio textus utrum asper.",
+          "largeCover": "https://placehold.co/300x300/4f3274/ff3700?text=Cupio textus utrum asper.",
+          "date": "Sun Aug 15 2027",
+          "category": "Kesaksian",
+          "likes": 27,
+          "author": "Caket Caket Prasasta",
+          "key": "-P0QJc2zO5HH9gjo4Flr"
         }
       ]
     },
-    "generatedAt": "2026-12-12T21:35:37.522Z"
+    "generatedAt": "2026-12-13T05:27:32.926Z"
   }
 };
 
@@ -1015,6 +1294,8 @@ const assets = {
   "@aio-ui/core": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.3/core.js"),
   "@aio-ui/form": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.3/form.js"),
   "@aio-ui/form/validation-adapter": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.3/form/validation-adapter.js"),
+  "@aio-ui/grid": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.3/grid.js"),
+  "@aio-ui/http-service": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.3/http-service.js"),
   "@aio-ui/input": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.3/input.js"),
   "@aio-ui/message": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.3/message.js"),
   "@aio-ui/router": () => import("https://cdn.jsdelivr.net/gh/sieteminerva/AIO-UI@v0.3.3/router.js"),
@@ -1029,6 +1310,7 @@ const assets = {
 const registry = new ComponentRegistry(assets);
 registry.register("accordion", () => ({ path: "@aio-ui/accordion" }));
 registry.register("form", (data) => { const payload = data?.content ?? data; return { path: "@aio-ui/form", export: "FormBuilder", config: payload?.config, schema: payload?.schema ?? payload, modules: [{ id: "input", path: "@aio-ui/form", export: "inputFormAdapter" }, { id: "message", path: "@aio-ui/message", export: "messageFormAdapter" }, { id: "validation", path: "@aio-ui/form/validation-adapter", export: "validationFormAdapter" }] }; });
+registry.register("grid", () => ({ path: "@aio-ui/grid" }));
 registry.register("message", () => ({ path: "@aio-ui/message" }));
 
 const pages = Object.fromEntries(PRESET.pages.map((page) => [page.id, page.content]));
@@ -1060,19 +1342,23 @@ const pageDefinitions = [
     "route": "home",
     "requires": [
       "accordion",
-      "form"
+      "grid"
     ]
   },
   {
-    "route": "karya",
-    "requires": []
+    "route": "layanan",
+    "requires": [
+      "accordion"
+    ]
   },
   {
-    "route": "karya-detail",
-    "requires": []
+    "route": "portofolio",
+    "requires": [
+      "grid"
+    ]
   },
   {
-    "route": "tentang",
+    "route": "kontak",
     "requires": [
       "form"
     ]
@@ -1126,6 +1412,7 @@ app
   .registerModule(registry)
   .registerModule(HashRouter)
   .registerModule(DOMRenderer)
+  .registerModule(HttpService, { url: PRESET.data[0].endpoint, cacheEnabled: true })
   .registerModule(AnimationsService);
 
 /**
